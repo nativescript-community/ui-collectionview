@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.2.1](https://github.com/@nativescript-community/ui-collectionview/compare/v6.2.0...v6.2.1) (2026-12-01)
+
+### Bug Fixes
+
+* **ios:** don't reload visible cells on every onLoaded ([418b630](https://github.com/@nativescript-community/ui-collectionview/commit/418b6305c9918ce9a1f73aa8c219d47039eed16e))
+
 ## [6.2.0](https://github.com/@nativescript-community/ui-collectionview/compare/v6.1.3...v6.2.0) (2026-11-26)
 
 ### Features
