@@ -247,10 +247,11 @@ export class CollectionView extends CollectionViewBase {
     }
     onLoaded() {
         super.onLoaded();
-        // we need refreshVisibleItems
         // if some items were updated while unloaded they wont re layout
-        // after this (because we are not a Layout view)
-        this.refreshVisibleItems();
+        // after this (because we are not a Layout view).
+        // We dont use refreshVisibleItems as reloading the cells (on each app resume)
+        // makes a reused cell show for a moment the image of its previous item
+        this.relayoutVisibleItems();
     }
     eachChild(callback: (child: ViewBase) => boolean) {
         // used for css updates (like theme change)
@@ -848,27 +849,39 @@ export class CollectionView extends CollectionViewBase {
         }, this);
     }
 
+    private clearCachedSizes(indexPaths: NSArray<NSIndexPath>) {
+        const sizes: NSMutableArray<NSValue> = this._delegate instanceof UICollectionViewDelegateImpl ? this._delegate.cachedSizes : null;
+        if (sizes) {
+            Array.from<NSIndexPath>(indexPaths).forEach((value) => {
+                if (value.row < sizes.count) {
+                    sizes.replaceObjectAtIndexWithObject(value.row, NSValue.valueWithCGSize(CGSizeZero));
+                }
+            });
+        }
+    }
+
+    // lays the visible cells out again where they are: unlike refreshVisibleItems the cells are not swapped
+    private relayoutVisibleItems() {
+        const view = this.nativeViewProtected;
+        if (!view || view.indexPathsForVisibleItems.count <= 0) {
+            return;
+        }
+        this.clearCachedSizes(view.indexPathsForVisibleItems);
+        Array.from<UICollectionViewCell>(view.visibleCells).forEach((cell) => cell.contentView.subviews.objectAtIndex(0)?.setNeedsLayout());
+        view.collectionViewLayout.invalidateLayout();
+    }
+
     refreshVisibleItems() {
         const view = this.nativeViewProtected;
         if (!view) {
             return;
         }
         this._refreshingVisible = true;
-        const sizes: NSMutableArray<NSValue> = this._delegate instanceof UICollectionViewDelegateImpl ? this._delegate.cachedSizes : null;
-
         const visibles = view.indexPathsForVisibleItems;
         if (visibles.count <= 0) {
             return;
         }
-
-        if (sizes) {
-            const indexes: NSIndexPath[] = Array.from(visibles);
-            indexes.forEach((value) => {
-                if (value.row < sizes.count) {
-                    sizes.replaceObjectAtIndexWithObject(value.row, NSValue.valueWithCGSize(CGSizeZero));
-                }
-            });
-        }
+        this.clearCachedSizes(visibles);
 
         UIView.performWithoutAnimation(() => {
             view.performBatchUpdatesCompletion(
