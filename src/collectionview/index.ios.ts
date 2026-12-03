@@ -210,6 +210,13 @@ export class CollectionView extends CollectionViewBase {
             this.nativeViewProtected.delegate = this._delegate;
         }
 
+        // UIKit's own drag-to-reorder is on by default on Mac Catalyst: it starts from anywhere on a movable
+        // cell and never reaches handleReorderEnd (no itemReordered). Reordering goes through
+        // startDragging / reorderLongPress, as on iOS.
+        if (isMacCatalyst) {
+            nativeView.dragInteractionEnabled = false;
+        }
+
         this._setNativeClipToBounds();
         // property defaults never go through setNative
         this.updateMouseDragScroll(this.mouseDragScroll);
