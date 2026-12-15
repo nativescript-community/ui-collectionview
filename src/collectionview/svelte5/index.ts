@@ -1,14 +1,72 @@
 // Svelte 5 binding, for @nativescript-community/svelte-native >= 5. The Svelte 4 one is in ../svelte.
 // Its view fields have their own names so both bindings can be compiled together.
-import { ContentView, ItemEventData, View, ViewBase, profile } from '@nativescript/core';
+import { ContentView, CoreTypes, EventData, ItemEventData, View, ViewBase, profile } from '@nativescript/core';
 import { NativeViewElementNode, TemplateElement, TemplateInstance, ViewNode, createElement, registerElement } from '@nativescript-community/svelte-native/dom';
 import { CollectionView } from '..';
+// brings in the `svelteNative.JSX` types declared below
+import type {} from '@nativescript-community/svelte-native';
 
 declare module '@nativescript/core/ui/core/view-base' {
     interface ViewBase {
         __Svelte5Instance__?: TemplateInstance;
         __Svelte5Builder__?: (parentView: ViewNode, item: any, index: number) => void;
         __Svelte5Index__?: number;
+    }
+}
+
+// the collectionview element for svelte-check: the app only has to import this binding to get it.
+// Property types come from the `CollectionView` class, only the key list is written here.
+type CollectionViewProperties = Partial<
+    Pick<
+        CollectionView,
+        | 'autoReloadItemOnLayout'
+        | 'isBounceEnabled'
+        | 'isScrollEnabled'
+        | 'itemOverlap'
+        | 'layoutStyle'
+        | 'loadMoreThreshold'
+        | 'orientation'
+        | 'plugins'
+        | 'reorderEnabled'
+        | 'reorderLongPressEnabled'
+        | 'reverseLayout'
+        | 'scrollBarIndicatorVisible'
+        | 'scrollOffset'
+        | 'spanSize'
+    >
+>;
+declare global {
+    namespace svelteNative.JSX {
+        interface CollectionViewAttributes extends ViewAttributes, CollectionViewProperties {
+            // a template writes a length as a string (`rowHeight="100%"`), which the class types do not accept
+            colWidth?: CollectionView['colWidth'] | string;
+            horizontalSpacing?: CollectionView['horizontalSpacing'] | string;
+            rowHeight?: CollectionView['rowHeight'] | string;
+            verticalSpacing?: CollectionView['verticalSpacing'] | string;
+            // not declared on the class: implemented by one platform only
+            animateItemUpdate?: boolean;
+            autoSize?: boolean;
+            contentInsetAdjustmentBehavior?: number;
+            estimatedItemSize?: boolean;
+            itemIdGenerator?: (item: any, index: number) => number;
+            nestedScrollingEnabled?: boolean;
+            items?: any;
+            itemTemplateSelector?: (item: any, index: number, items: any) => string;
+            padding?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
+            paddingBottom?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
+            paddingLeft?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
+            paddingRight?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
+            paddingTop?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
+            'on:dataPopulated'?: (args: EventData) => void;
+            'on:itemReorderCheck'?: (args: EventData) => void;
+            'on:itemReordered'?: (args: EventData) => void;
+            'on:itemReorderStarting'?: (args: EventData) => void;
+            'on:layoutCompleted'?: (args: EventData) => void;
+            'on:scroll'?: (args: EventData) => void;
+        }
+        interface IntrinsicElements {
+            collectionview: CollectionViewAttributes;
+        }
     }
 }
 
