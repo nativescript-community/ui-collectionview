@@ -2,7 +2,7 @@
 // Its view fields have their own names so both bindings can be compiled together.
 import { ContentView, CoreTypes, EventData, ItemEventData, View, ViewBase, profile } from '@nativescript/core';
 import { NativeViewElementNode, TemplateElement, TemplateInstance, ViewNode, createElement, registerElement } from '@nativescript-community/svelte-native/dom';
-import { CollectionView } from '..';
+import { CollectionView, type CollectionViewProperties } from '..';
 // brings in the `svelteNative.JSX` types declared below
 import type {} from '@nativescript-community/svelte-native';
 
@@ -15,41 +15,17 @@ declare module '@nativescript/core/ui/core/view-base' {
 }
 
 // the collectionview element for svelte-check: the app only has to import this binding to get it.
-// Property types come from the `CollectionView` class, only the key list is written here.
-type CollectionViewProperties = Partial<
-    Pick<
-        CollectionView,
-        | 'autoReloadItemOnLayout'
-        | 'isBounceEnabled'
-        | 'isScrollEnabled'
-        | 'itemOverlap'
-        | 'layoutStyle'
-        | 'loadMoreThreshold'
-        | 'orientation'
-        | 'plugins'
-        | 'reorderEnabled'
-        | 'reorderLongPressEnabled'
-        | 'reverseLayout'
-        | 'scrollBarIndicatorVisible'
-        | 'scrollOffset'
-        | 'spanSize'
-    >
->;
+// The attributes are the `CollectionViewProperties` of the plugin; only what a template writes differently is here.
 declare global {
     namespace svelteNative.JSX {
-        interface CollectionViewAttributes extends ViewAttributes, CollectionViewProperties {
+        interface CollectionViewAttributes
+            extends ViewAttributes,
+                Partial<Omit<CollectionViewProperties, 'colWidth' | 'horizontalSpacing' | 'rowHeight' | 'verticalSpacing'>> {
             // a template writes a length as a string (`rowHeight="100%"`), which the class types do not accept
-            colWidth?: CollectionView['colWidth'] | string;
-            horizontalSpacing?: CollectionView['horizontalSpacing'] | string;
-            rowHeight?: CollectionView['rowHeight'] | string;
-            verticalSpacing?: CollectionView['verticalSpacing'] | string;
-            // not declared on the class: implemented by one platform only
-            animateItemUpdate?: boolean;
-            autoSize?: boolean;
-            contentInsetAdjustmentBehavior?: number;
-            estimatedItemSize?: boolean;
-            itemIdGenerator?: (item: any, index: number) => number;
-            nestedScrollingEnabled?: boolean;
+            colWidth?: CollectionViewProperties['colWidth'] | string;
+            horizontalSpacing?: CollectionViewProperties['horizontalSpacing'] | string;
+            rowHeight?: CollectionViewProperties['rowHeight'] | string;
+            verticalSpacing?: CollectionViewProperties['verticalSpacing'] | string;
             items?: any;
             itemTemplateSelector?: (item: any, index: number, items: any) => string;
             padding?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
