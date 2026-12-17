@@ -45,6 +45,21 @@ export interface CollectionViewItemDisplayEventData extends EventData {
     index?: number;
 }
 
+export interface CollectionViewScrollEventData extends EventData {
+    scrollOffset: number;
+    scrollSize: number;
+    scrollOffsetPercentage: number;
+    dx?: number;
+    dy?: number;
+}
+
+/** `itemReorderStarting` and `itemReorderCheck`: set `returnValue` to `false` to refuse the move. */
+export interface CollectionViewReorderEventData extends CollectionViewItemEventData {
+    returnValue?: boolean;
+    /** the target position, for `itemReorderCheck` and `itemReordered` */
+    data?: { targetIndex: number };
+}
+
 /**
  * Defines the different view types that {@link RadListView} can display in various scenarios.
  */

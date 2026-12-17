@@ -2,7 +2,14 @@
 // Its view fields have their own names so both bindings can be compiled together.
 import { ContentView, CoreTypes, EventData, ItemEventData, View, ViewBase, profile } from '@nativescript/core';
 import { NativeViewElementNode, TemplateElement, TemplateInstance, ViewNode, createElement, registerElement } from '@nativescript-community/svelte-native/dom';
-import { CollectionView, type CollectionViewProperties } from '..';
+import {
+    CollectionView,
+    type CollectionViewItemDisplayEventData,
+    type CollectionViewItemEventData,
+    type CollectionViewProperties,
+    type CollectionViewReorderEventData,
+    type CollectionViewScrollEventData
+} from '..';
 // brings in the `svelteNative.JSX` types declared below
 import type {} from '@nativescript-community/svelte-native';
 
@@ -34,11 +41,17 @@ declare global {
             paddingRight?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
             paddingTop?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
             'on:dataPopulated'?: (args: EventData) => void;
-            'on:itemReorderCheck'?: (args: EventData) => void;
-            'on:itemReordered'?: (args: EventData) => void;
-            'on:itemReorderStarting'?: (args: EventData) => void;
             'on:layoutCompleted'?: (args: EventData) => void;
-            'on:scroll'?: (args: EventData) => void;
+            'on:loadMoreItems'?: (args: EventData) => void;
+            'on:scroll'?: (args: CollectionViewScrollEventData) => void;
+            'on:scrollStart'?: (args: CollectionViewScrollEventData) => void;
+            'on:scrollEnd'?: (args: CollectionViewScrollEventData) => void;
+            'on:itemTap'?: (args: CollectionViewItemEventData) => void;
+            'on:displayItem'?: (args: CollectionViewItemDisplayEventData) => void;
+            'on:itemReorderStarting'?: (args: CollectionViewReorderEventData) => void;
+            'on:itemReorderStarted'?: (args: CollectionViewItemEventData) => void;
+            'on:itemReorderCheck'?: (args: CollectionViewReorderEventData) => void;
+            'on:itemReordered'?: (args: CollectionViewReorderEventData) => void;
         }
         interface IntrinsicElements {
             collectionview: CollectionViewAttributes;
