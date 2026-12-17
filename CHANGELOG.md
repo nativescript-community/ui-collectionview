@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.4.0](https://github.com/@nativescript-community/ui-collectionview/compare/v6.3.0...v6.4.0) (2026-12-17)
+
+### Features
+
+* **svelte5:** make `swipemenu/svelte5` the single entry for Svelte 5 apps ([cc05182](https://github.com/@nativescript-community/ui-collectionview/commit/cc051824905096618381e0ddf25ed3c1bbe50f83))
+* **svelte5:** type the swipemenu element attributes from `SwipeMenuProperties` ([488cfbc](https://github.com/@nativescript-community/ui-collectionview/commit/488cfbc2aea36c8dca0687a6e57fadd6dcdab223))
+
 ## [6.3.0](https://github.com/@nativescript-community/ui-collectionview/compare/v6.2.2...v6.3.0) (2026-12-17)
 
 ### Features
