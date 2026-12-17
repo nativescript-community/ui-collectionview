@@ -1,5 +1,5 @@
-// Svelte 5 typings of the swipemenu element, for @nativescript-community/svelte-native >= 5. Types only, no
-// runtime: the element itself is registered by the binding in ../svelte.
+// JSX attributes of the swipemenu element, for @nativescript-community/svelte-native >= 5. Types only,
+// loaded by the type re-export of ./index.ts.
 import type { DrawerEventData } from '@nativescript-community/ui-drawer';
 import type { SwipeMenuProperties } from '..';
 // brings in the `svelteNative.JSX` types declared below
@@ -27,3 +27,5 @@ declare global {
         }
     }
 }
+
+export type SwipeMenuAttributes = svelteNative.JSX.SwipeMenuAttributes;
