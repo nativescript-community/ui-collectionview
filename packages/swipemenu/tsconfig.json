@@ -9,6 +9,6 @@
         },
     },
     "include": ["../../src/swipemenu/**/*.ts", "../../references.d.ts", "../../tools/references.d.ts", "../../src/references.d.ts"],
-    "exclude": ["../../src/swipemenu/vue3/**/*.ts", "../../src/swipemenu/angular/**"],
+    "exclude": ["../../src/swipemenu/vue3/**/*.ts", "../../src/swipemenu/svelte5/**/*", "../../src/swipemenu/angular/**"],
     "references": [{ "path": "./tsconfig.vue3.json" }, { "path": "../collectionview" }]
 }

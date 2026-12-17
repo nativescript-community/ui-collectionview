@@ -1,6 +1,6 @@
 import { applyMixins } from '@nativescript-community/class-mixins';
 import { CollectionView, CollectionViewBase } from '@nativescript-community/ui-collectionview';
-import { Drawer, install as installDrawer } from '@nativescript-community/ui-drawer';
+import { Drawer, Mode, install as installDrawer } from '@nativescript-community/ui-drawer';
 import { CSSType, ContentView, ItemsSource, Property, View, booleanConverter } from '@nativescript/core';
 
 export { Side } from '@nativescript-community/ui-drawer';
@@ -135,6 +135,54 @@ export function overrideCollectionView() {
 }
 
 export let PAN_GESTURE_TAG = 180000;
+
+/**
+ * The properties of the `swipemenu` element a template can set as an attribute.
+ * They come from the `Drawer` class the menu extends, the modes are narrowed from `any`.
+ */
+export interface SwipeMenuProperties
+    extends Pick<
+        Drawer,
+        | 'animationFunction'
+        | 'backDropEnabled'
+        | 'backdropColor'
+        | 'backdropProperties'
+        | 'backdropTapGestureEnabled'
+        | 'bottomClosedDrawerAllowDraging'
+        | 'bottomDrawer'
+        | 'bottomOpenedDrawerAllowDraging'
+        | 'bottomSwipeDistance'
+        | 'closeAnimationDuration'
+        | 'gestureEnabled'
+        | 'gestureHandlerOptions'
+        | 'gestureMinDist'
+        | 'gestureTag'
+        | 'leftClosedDrawerAllowDraging'
+        | 'leftDrawer'
+        | 'leftOpenedDrawerAllowDraging'
+        | 'leftSwipeDistance'
+        | 'mainContent'
+        | 'openAnimationDuration'
+        | 'rightClosedDrawerAllowDraging'
+        | 'rightDrawer'
+        | 'rightOpenedDrawerAllowDraging'
+        | 'rightSwipeDistance'
+        | 'shouldPan'
+        | 'shouldStartSheetDragging'
+        | 'simultaneousHandlers'
+        | 'startingSide'
+        | 'topClosedDrawerAllowDraging'
+        | 'topDrawer'
+        | 'topOpenedDrawerAllowDraging'
+        | 'topSwipeDistance'
+        | 'translationFunction'
+        | 'waitFor'
+    > {
+    bottomDrawerMode: Mode;
+    leftDrawerMode: Mode;
+    rightDrawerMode: Mode;
+    topDrawerMode: Mode;
+}
 
 @CSSType('SwipeMenu')
 export class SwipeMenu extends Drawer {
