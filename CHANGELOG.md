@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.4.1](https://github.com/@nativescript-community/ui-collectionview/compare/v6.4.0...v6.4.1) (2026-12-17)
+
+### Features
+
+* **svelte5:** type the collectionview events and declare the missing ones ([0847456](https://github.com/@nativescript-community/ui-collectionview/commit/0847456d4ca5a8ef502418c5c9ae6e84e5b581ed))
+
 ## [6.4.0](https://github.com/@nativescript-community/ui-collectionview/compare/v6.3.0...v6.4.0) (2026-12-17)
 
 ### Features
