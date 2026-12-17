@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.3.0](https://github.com/@nativescript-community/ui-collectionview/compare/v6.2.2...v6.3.0) (2026-12-17)
+
+### Features
+
+* **svelte5:** add a typed CollectionView component with snippet templates ([180cb67](https://github.com/@nativescript-community/ui-collectionview/commit/180cb672314bc23d37d4e674f58c9437b3884fbc))
+* **svelte5:** build the collectionview JSX attributes from `CollectionViewProperties` ([18eb130](https://github.com/@nativescript-community/ui-collectionview/commit/18eb13029dd7f57e191e2b99b23f3c5f46fcce10))
+
 ## [6.2.2](https://github.com/@nativescript-community/ui-collectionview/compare/v6.2.1...v6.2.2) (2026-12-03)
 
 ### Bug Fixes
