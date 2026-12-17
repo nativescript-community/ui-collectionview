@@ -1,14 +1,48 @@
 // Svelte 5 binding, for @nativescript-community/svelte-native >= 5. The Svelte 4 one is in ../svelte.
 // Its view fields have their own names so both bindings can be compiled together.
-import { ContentView, ItemEventData, View, ViewBase, profile } from '@nativescript/core';
+import { ContentView, CoreTypes, EventData, ItemEventData, View, ViewBase, profile } from '@nativescript/core';
 import { NativeViewElementNode, TemplateElement, TemplateInstance, ViewNode, createElement, registerElement } from '@nativescript-community/svelte-native/dom';
-import { CollectionView } from '..';
+import { CollectionView, type CollectionViewProperties } from '..';
+// brings in the `svelteNative.JSX` types declared below
+import type {} from '@nativescript-community/svelte-native';
 
 declare module '@nativescript/core/ui/core/view-base' {
     interface ViewBase {
         __Svelte5Instance__?: TemplateInstance;
         __Svelte5Builder__?: (parentView: ViewNode, item: any, index: number) => void;
         __Svelte5Index__?: number;
+    }
+}
+
+// the collectionview element for svelte-check: the app only has to import this binding to get it.
+// The attributes are the `CollectionViewProperties` of the plugin; only what a template writes differently is here.
+declare global {
+    namespace svelteNative.JSX {
+        interface CollectionViewAttributes
+            extends ViewAttributes,
+                Partial<Omit<CollectionViewProperties, 'colWidth' | 'horizontalSpacing' | 'rowHeight' | 'verticalSpacing'>> {
+            // a template writes a length as a string (`rowHeight="100%"`), which the class types do not accept
+            colWidth?: CollectionViewProperties['colWidth'] | string;
+            horizontalSpacing?: CollectionViewProperties['horizontalSpacing'] | string;
+            rowHeight?: CollectionViewProperties['rowHeight'] | string;
+            verticalSpacing?: CollectionViewProperties['verticalSpacing'] | string;
+            items?: any;
+            itemTemplateSelector?: (item: any, index: number, items: any) => string;
+            padding?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
+            paddingBottom?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
+            paddingLeft?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
+            paddingRight?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
+            paddingTop?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
+            'on:dataPopulated'?: (args: EventData) => void;
+            'on:itemReorderCheck'?: (args: EventData) => void;
+            'on:itemReordered'?: (args: EventData) => void;
+            'on:itemReorderStarting'?: (args: EventData) => void;
+            'on:layoutCompleted'?: (args: EventData) => void;
+            'on:scroll'?: (args: EventData) => void;
+        }
+        interface IntrinsicElements {
+            collectionview: CollectionViewAttributes;
+        }
     }
 }
 

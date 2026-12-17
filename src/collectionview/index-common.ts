@@ -94,6 +94,53 @@ function toDevicePixels(length: CoreTypesLength, auto: number = Number.NaN, pare
     }
 }
 
+/**
+ * The attributes of a `<collectionview>`: the JSX typings of the svelte bindings are built from this interface, so a
+ * property is an element attribute when it is declared here. Merged into `CollectionViewBase` below.
+ */
+export interface CollectionViewProperties {
+    isBounceEnabled: boolean;
+    isScrollEnabled: boolean;
+    reverseLayout: boolean;
+    orientation: Orientation;
+    rowHeight: CoreTypesLength;
+    colWidth: CoreTypesLength;
+    verticalSpacing: CoreTypes.LengthType;
+    horizontalSpacing: CoreTypes.LengthType;
+    spanSize: (item: any, index: number) => number;
+    itemOverlap: (item: any, index: number) => [number, number, number, number];
+    itemIdGenerator: (item: any, index: number, items: any) => number;
+    loadMoreThreshold: number;
+    scrollOffset: number;
+    reorderEnabled: boolean;
+    /** Used on iOS to auto update cells size if the cell request a layout change (like image itemLoading).
+     * Experimental and true by default
+     */
+    autoReloadItemOnLayout: boolean;
+    reorderLongPressEnabled: boolean;
+    scrollBarIndicatorVisible: boolean;
+    layoutStyle: string;
+    plugins: string[];
+    /** Mac Catalyst only. What a horizontal collectionview does with the vertical mouse wheel:
+     * 'always' scrolls horizontally, 'never' leaves it to the parent, 'auto' (default) scrolls horizontally
+     * unless an ancestor scroll view can scroll vertically.
+     */
+    wheelScroll: WheelScrollMode;
+    /** Mac Catalyst only. Scroll with click+drag, like a touch screen. True by default. */
+    mouseDragScroll: boolean;
+    /** Android and iOS: animate the changes of the items. */
+    animateItemUpdate: boolean;
+    /** Android only. */
+    nestedScrollingEnabled: boolean;
+    /** iOS only. */
+    autoSize: boolean;
+    /** iOS only. */
+    contentInsetAdjustmentBehavior: ContentInsetAdjustmentBehavior;
+    /** iOS only. */
+    estimatedItemSize: boolean;
+}
+export interface CollectionViewBase extends CollectionViewProperties {}
+
 @CSSType('CollectionView')
 export abstract class CollectionViewBase extends View implements CollectionViewDefinition {
     public static itemLoadingEvent = 'itemLoading';
@@ -114,48 +161,18 @@ export abstract class CollectionViewBase extends View implements CollectionViewD
     public static knownFunctions = ['itemTemplateSelector', 'itemIdGenerator', 'spanSize']; // See component-builder.ts isKnownFunction
 
     public allowCssPropagation: boolean;
-    public isBounceEnabled: boolean;
-    public isScrollEnabled: boolean;
-    public reverseLayout: boolean;
-    public orientation: Orientation;
     public itemTemplate: string | Template;
     public itemTemplates: string | KeyedTemplate[];
     public itemTemplateSelector: string | ((item: any, index: number, items: any) => string);
     public isItemsSourceIn: boolean;
-    public rowHeight: CoreTypesLength;
-    public colWidth: CoreTypesLength;
-    public verticalSpacing: CoreTypes.LengthType;
-    public horizontalSpacing: CoreTypes.LengthType;
-
-    spanSize: (item, index: number) => number;
-    itemOverlap: (item, index: number) => [number, number, number, number];
     public _innerWidth: number = 0;
     public _innerHeight: number = 0;
     public _effectiveRowHeight: number;
     public _effectiveColWidth: number;
 
-    public loadMoreThreshold: number;
-    public scrollOffset: number;
-
-    public reorderEnabled: boolean;
-
-    /** Used on iOS to auto update cells size if the cell request a layout change (like image itemLoading).
-     * Experimental and true by default
-     */
-    public autoReloadItemOnLayout: boolean;
-    public reorderLongPressEnabled: boolean;
-    /** Mac Catalyst only. What a horizontal collectionview does with the vertical mouse wheel:
-     * 'always' scrolls horizontally, 'never' leaves it to the parent, 'auto' (default) scrolls horizontally
-     * unless an ancestor scroll view can scroll vertically.
-     */
-    public wheelScroll: WheelScrollMode;
-    /** Mac Catalyst only. Scroll with click+drag, like a touch screen. True by default. */
-    public mouseDragScroll: boolean;
-    protected _dataUpdatesSuspended = false;
-    public scrollBarIndicatorVisible: boolean;
-
     public layoutStyle: string = 'grid';
     public plugins: string[] = [];
+    protected _dataUpdatesSuspended = false;
     public static plugins: { [k: string]: Plugin } = {};
     public static registerPlugin(key: string, plugin: Plugin) {
         this.plugins[key] = plugin;
