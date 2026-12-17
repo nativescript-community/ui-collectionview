@@ -1,4 +1,4 @@
-<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>CollectionViewBase | Documentation</title><meta name="description" content="Documentation for Documentation"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>CollectionViewBase | Documentation</title><meta name="description" content="Documentation for Documentation"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script><script async src="../assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
 <div class="tsd-toolbar-contents container"><a href="../index.html" class="title">Documentation</a>
 <div id="tsd-toolbar-links"><a href="https://docs.nativescript.org">Nativescript Doc</a></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
 <ul role="listbox" id="tsd-search-results"></ul>
@@ -11,9 +11,10 @@
 <li><a href="../modules/collectionview.html">collectionview</a></li>
 <li><a href="" aria-current="page">CollectionViewBase</a></li></ul>
 <h1>Class CollectionViewBase<code class="tsd-tag">Abstract</code></h1></div>
-<section class="tsd-panel tsd-hierarchy" data-refl="405">
+<section class="tsd-panel tsd-hierarchy" data-refl="458">
 <h4>Hierarchy (<a href="../hierarchy.html#collectionview.CollectionViewBase">View Summary</a>)</h4>
 <ul class="tsd-hierarchy">
+<li class="tsd-hierarchy-item"><a href="../interfaces/collectionview.CollectionViewProperties.html" class="tsd-signature-type tsd-kind-interface">CollectionViewProperties</a></li>
 <li class="tsd-hierarchy-item"><span class="tsd-signature-type">View</span>
 <ul class="tsd-hierarchy">
 <li class="tsd-hierarchy-item"><span class="tsd-hierarchy-target">CollectionViewBase</span>
@@ -29,7 +30,8 @@
 <li class="tsd-index-signature">
 <div class="tsd-signature"><span class="tsd-signature-symbol">[</span><span class="tsd-kind-parameter">key</span>: <span class="tsd-signature-type">symbol</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-symbol">()</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">string</span></div></li></ul></section><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:31</li></ul></aside>
+<li>Defined in packages/collectionview/index-common.d.ts:76</li>
+<li>Defined in packages/collectionview/index-common.d.ts:78</li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -56,34 +58,40 @@
 <a href="#_replaceditems" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>replaced<wbr/>Items</span></a>
 <a href="#_templaterowheights" class="tsd-index-link tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>template<wbr/>Row<wbr/>Heights</span></a>
 <a href="#allowcsspropagation" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>allow<wbr/>Css<wbr/>Propagation</span></a>
-<a href="#autoreloaditemonlayout" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>auto<wbr/>Reload<wbr/>Item<wbr/>On<wbr/>Layout</span></a>
-<a href="#colwidth" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>col<wbr/>Width</span></a>
+<a href="#animateitemupdate" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>animate<wbr/>Item<wbr/>Update</span></a>
+<a href="#autoreloaditemonlayout" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>auto<wbr/>Reload<wbr/>Item<wbr/>On<wbr/>Layout</span></a>
+<a href="#autosize" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>auto<wbr/>Size</span></a>
+<a href="#colwidth" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>col<wbr/>Width</span></a>
+<a href="#contentinsetadjustmentbehavior" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>content<wbr/>Inset<wbr/>Adjustment<wbr/>Behavior</span></a>
 <a href="#draggingview" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>dragging<wbr/>View</span></a>
-<a href="#horizontalspacing" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>horizontal<wbr/>Spacing</span></a>
-<a href="#isbounceenabled" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>is<wbr/>Bounce<wbr/>Enabled</span></a>
+<a href="#estimateditemsize" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>estimated<wbr/>Item<wbr/>Size</span></a>
+<a href="#horizontalspacing" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>horizontal<wbr/>Spacing</span></a>
+<a href="#isbounceenabled" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>is<wbr/>Bounce<wbr/>Enabled</span></a>
 <a href="#isitemssourcein" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>is<wbr/>Items<wbr/>Source<wbr/>In</span></a>
-<a href="#isscrollenabled" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>is<wbr/>Scroll<wbr/>Enabled</span></a>
-<a href="#itemoverlap" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Overlap</span></a>
+<a href="#isscrollenabled" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>is<wbr/>Scroll<wbr/>Enabled</span></a>
+<a href="#itemidgenerator" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Id<wbr/>Generator</span></a>
+<a href="#itemoverlap" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Overlap</span></a>
 <a href="#items" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>items</span></a>
 <a href="#itemtemplate" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Template</span></a>
 <a href="#itemtemplates" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Templates</span></a>
 <a href="#itemtemplateselector" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Template<wbr/>Selector</span></a>
-<a href="#layoutstyle" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>layout<wbr/>Style</span></a>
-<a href="#loadmorethreshold" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>load<wbr/>More<wbr/>Threshold</span></a>
-<a href="#mousedragscroll" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>mouse<wbr/>Drag<wbr/>Scroll</span></a>
+<a href="#layoutstyle" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>layout<wbr/>Style</span></a>
+<a href="#loadmorethreshold" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>load<wbr/>More<wbr/>Threshold</span></a>
+<a href="#mousedragscroll" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>mouse<wbr/>Drag<wbr/>Scroll</span></a>
+<a href="#nestedscrollingenabled" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>nested<wbr/>Scrolling<wbr/>Enabled</span></a>
 <a href="#onitemoverlapchanged" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>on<wbr/>Item<wbr/>Overlap<wbr/>Changed</span></a>
 <a href="#onspansizechanged" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>on<wbr/>Span<wbr/>Size<wbr/>Changed</span></a>
-<a href="#orientation" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>orientation</span></a>
-<a href="#plugins" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>plugins</span></a>
-<a href="#reorderenabled" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reorder<wbr/>Enabled</span></a>
-<a href="#reorderlongpressenabled" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reorder<wbr/>Long<wbr/>Press<wbr/>Enabled</span></a>
-<a href="#reverselayout" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reverse<wbr/>Layout</span></a>
-<a href="#rowheight" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>row<wbr/>Height</span></a>
-<a href="#scrollbarindicatorvisible" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Bar<wbr/>Indicator<wbr/>Visible</span></a>
-<a href="#scrolloffset" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Offset</span></a>
-<a href="#spansize" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>span<wbr/>Size</span></a>
-<a href="#verticalspacing" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>vertical<wbr/>Spacing</span></a>
-<a href="#wheelscroll" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>wheel<wbr/>Scroll</span></a>
+<a href="#orientation" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>orientation</span></a>
+<a href="#plugins" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>plugins</span></a>
+<a href="#reorderenabled" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reorder<wbr/>Enabled</span></a>
+<a href="#reorderlongpressenabled" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reorder<wbr/>Long<wbr/>Press<wbr/>Enabled</span></a>
+<a href="#reverselayout" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reverse<wbr/>Layout</span></a>
+<a href="#rowheight" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>row<wbr/>Height</span></a>
+<a href="#scrollbarindicatorvisible" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Bar<wbr/>Indicator<wbr/>Visible</span></a>
+<a href="#scrolloffset" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Offset</span></a>
+<a href="#spansize" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>span<wbr/>Size</span></a>
+<a href="#verticalspacing" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>vertical<wbr/>Spacing</span></a>
+<a href="#wheelscroll" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>wheel<wbr/>Scroll</span></a>
 <a href="#bindedevent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>binded<wbr/>Event</span></a>
 <a href="#datapopulatedevent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>data<wbr/>Populated<wbr/>Event</span></a>
 <a href="#displayitemevent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>display<wbr/>Item<wbr/>Event</span></a>
@@ -98,7 +106,7 @@
 <a href="#knownfunctions" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>known<wbr/>Functions</span></a>
 <a href="#layoutstyles" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>layout<wbr/>Styles</span></a>
 <a href="#loadmoreitemsevent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>load<wbr/>More<wbr/>Items<wbr/>Event</span></a>
-<a href="#plugins-1" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>plugins</span></a>
+<a href="#plugins-1" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>plugins</span></a>
 <a href="#scrollendevent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>End<wbr/>Event</span></a>
 <a href="#scrollevent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Event</span></a>
 <a href="#scrollstartevent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Start<wbr/>Event</span></a>
@@ -176,369 +184,393 @@
 <div class="tsd-signature tsd-anchor-link" id="constructorcollectionviewbase"><span class="tsd-signature-keyword">new</span> <span class="tsd-kind-constructor-signature">CollectionViewBase</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <a href="" class="tsd-signature-type tsd-kind-class">CollectionViewBase</a><a href="#constructorcollectionviewbase" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">CollectionViewBase</a></h4><aside class="tsd-sources">
-<p>Overrides View.constructor</p>
+<p>Inherited from CollectionViewProperties.constructor</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:105</li></ul></aside></div></li></ul></section></section></details>
+<li>Defined in packages/collectionview/index-common.d.ts:126</li></ul></aside></div></li></ul></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Properties"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="properties-1">Properties<a href="#properties-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
 <section class="tsd-panel tsd-member tsd-is-protected">
 <h3 class="tsd-anchor-link" id="_dataupdatessuspended"><code class="tsd-tag">Protected</code><span>_<wbr/>data<wbr/>Updates<wbr/>Suspended</span><a href="#_dataupdatessuspended" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">_dataUpdatesSuspended</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._dataUpdatesSuspended</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:84</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:108</li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-protected">
 <h3 class="tsd-anchor-link" id="_defaulttemplate"><code class="tsd-tag">Protected</code><span>_<wbr/>default<wbr/>Template</span><a href="#_defaulttemplate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">_defaultTemplate</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">KeyedTemplate</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._defaultTemplate</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:103</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:124</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="_effectivecolwidth"><span>_<wbr/>effective<wbr/>Col<wbr/>Width</span><a href="#_effectivecolwidth" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">_effectiveColWidth</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._effectiveColWidth</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:68</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:105</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="_effectiverowheight"><span>_<wbr/>effective<wbr/>Row<wbr/>Height</span><a href="#_effectiverowheight" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">_effectiveRowHeight</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._effectiveRowHeight</p>
-<ul>
-<li>Defined in packages/collectionview/index-common.d.ts:67</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
-<h3 class="tsd-anchor-link" id="_frozenitems"><span>_<wbr/>frozen<wbr/>Items</span><a href="#_frozenitems" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">_frozenItems</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._frozenItems</p>
-<ul>
-<li>Defined in packages/collectionview/index-common.d.ts:122</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
-<h3 class="tsd-anchor-link" id="_innerheight"><span>_<wbr/>inner<wbr/>Height</span><a href="#_innerheight" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">_innerHeight</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._innerHeight</p>
-<ul>
-<li>Defined in packages/collectionview/index-common.d.ts:66</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
-<h3 class="tsd-anchor-link" id="_innerwidth"><span>_<wbr/>inner<wbr/>Width</span><a href="#_innerwidth" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">_innerWidth</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._innerWidth</p>
-<ul>
-<li>Defined in packages/collectionview/index-common.d.ts:65</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
-<h3 class="tsd-anchor-link" id="_isdatadirty"><span>_<wbr/>is<wbr/>Data<wbr/>Dirty</span><a href="#_isdatadirty" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">_isDataDirty</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._isDataDirty</p>
-<ul>
-<li>Defined in packages/collectionview/index-common.d.ts:165</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
-<h3 class="tsd-anchor-link" id="_itemidgenerator"><span>_<wbr/>item<wbr/>Id<wbr/>Generator</span><a href="#_itemidgenerator" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">_itemIdGenerator</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">item</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">index</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">items</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._itemIdGenerator</p>
-<ul>
-<li>Defined in packages/collectionview/index-common.d.ts:152</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
-<h3 class="tsd-anchor-link" id="_itemtemplateselector"><span>_<wbr/>item<wbr/>Template<wbr/>Selector</span><a href="#_itemtemplateselector" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">_itemTemplateSelector</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Function</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._itemTemplateSelector</p>
-<ul>
-<li>Defined in packages/collectionview/index-common.d.ts:149</li></ul></aside></section>
-<section class="tsd-panel tsd-member tsd-is-protected">
-<h3 class="tsd-anchor-link" id="_itemtemplatesinternal"><code class="tsd-tag">Protected</code><span>_<wbr/>item<wbr/>Templates<wbr/>Internal</span><a href="#_itemtemplatesinternal" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">_itemTemplatesInternal</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Map</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">KeyedTemplate</span><span class="tsd-signature-symbol">&gt;</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._itemTemplatesInternal</p>
-<ul>
-<li>Defined in packages/collectionview/index-common.d.ts:102</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
-<h3 class="tsd-anchor-link" id="_itemviewloader"><span>_<wbr/>item<wbr/>View<wbr/>Loader</span><a href="#_itemviewloader" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">_itemViewLoader</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._itemViewLoader</p>
-<ul>
-<li>Defined in packages/collectionview/index-common.d.ts:131</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
-<h3 class="tsd-anchor-link" id="_replaceditems"><span>_<wbr/>replaced<wbr/>Items</span><a href="#_replaceditems" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">_replacedItems</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._replacedItems</p>
-<ul>
-<li>Defined in packages/collectionview/index-common.d.ts:123</li></ul></aside></section>
-<section class="tsd-panel tsd-member tsd-is-protected">
-<h3 class="tsd-anchor-link" id="_templaterowheights"><code class="tsd-tag">Protected</code><span>_<wbr/>template<wbr/>Row<wbr/>Heights</span><a href="#_templaterowheights" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-signature"><span class="tsd-kind-property">_templateRowHeights</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Map</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">PercentLengthType</span><span class="tsd-signature-symbol">&gt;</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._templateRowHeights</p>
 <ul>
 <li>Defined in packages/collectionview/index-common.d.ts:104</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="_frozenitems"><span>_<wbr/>frozen<wbr/>Items</span><a href="#_frozenitems" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">_frozenItems</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:143</li></ul></aside></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="_innerheight"><span>_<wbr/>inner<wbr/>Height</span><a href="#_innerheight" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">_innerHeight</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:103</li></ul></aside></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="_innerwidth"><span>_<wbr/>inner<wbr/>Width</span><a href="#_innerwidth" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">_innerWidth</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:102</li></ul></aside></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="_isdatadirty"><span>_<wbr/>is<wbr/>Data<wbr/>Dirty</span><a href="#_isdatadirty" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">_isDataDirty</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:186</li></ul></aside></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="_itemidgenerator"><span>_<wbr/>item<wbr/>Id<wbr/>Generator</span><a href="#_itemidgenerator" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">_itemIdGenerator</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">item</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">index</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">items</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:173</li></ul></aside></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="_itemtemplateselector"><span>_<wbr/>item<wbr/>Template<wbr/>Selector</span><a href="#_itemtemplateselector" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">_itemTemplateSelector</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Function</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:170</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-protected">
+<h3 class="tsd-anchor-link" id="_itemtemplatesinternal"><code class="tsd-tag">Protected</code><span>_<wbr/>item<wbr/>Templates<wbr/>Internal</span><a href="#_itemtemplatesinternal" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">_itemTemplatesInternal</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Map</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">KeyedTemplate</span><span class="tsd-signature-symbol">&gt;</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:123</li></ul></aside></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="_itemviewloader"><span>_<wbr/>item<wbr/>View<wbr/>Loader</span><a href="#_itemviewloader" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">_itemViewLoader</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:152</li></ul></aside></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="_replaceditems"><span>_<wbr/>replaced<wbr/>Items</span><a href="#_replaceditems" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">_replacedItems</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:144</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-protected">
+<h3 class="tsd-anchor-link" id="_templaterowheights"><code class="tsd-tag">Protected</code><span>_<wbr/>template<wbr/>Row<wbr/>Heights</span><a href="#_templaterowheights" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">_templateRowHeights</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Map</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">PercentLengthType</span><span class="tsd-signature-symbol">&gt;</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:125</li></ul></aside></section>
+<section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="allowcsspropagation"><span>allow<wbr/>Css<wbr/>Propagation</span><a href="#allowcsspropagation" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">allowCssPropagation</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.allowCssPropagation</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:50</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:97</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="animateitemupdate"><span>animate<wbr/>Item<wbr/>Update</span><a href="#animateitemupdate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">animateItemUpdate</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
+<div class="tsd-comment tsd-typography"><p>Android and iOS: animate the changes of the items.</p>
+</div><aside class="tsd-sources">
+<p>Inherited from CollectionViewProperties.animateItemUpdate</p>
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:66</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="autoreloaditemonlayout"><span>auto<wbr/>Reload<wbr/>Item<wbr/>On<wbr/>Layout</span><a href="#autoreloaditemonlayout" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">autoReloadItemOnLayout</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 <div class="tsd-comment tsd-typography"><p>Used on iOS to auto update cells size if the cell request a layout change (like image itemLoading).
 Experimental and true by default</p>
 </div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.autoReloadItemOnLayout</p>
+<p>Inherited from CollectionViewProperties.autoReloadItemOnLayout</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:75</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:53</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="autosize"><span>auto<wbr/>Size</span><a href="#autosize" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">autoSize</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
+<div class="tsd-comment tsd-typography"><p>iOS only.</p>
+</div><aside class="tsd-sources">
+<p>Inherited from CollectionViewProperties.autoSize</p>
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:70</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="colwidth"><span>col<wbr/>Width</span><a href="#colwidth" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">colWidth</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">CoreTypesLength</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.colWidth</p>
+<p>Inherited from CollectionViewProperties.colWidth</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:60</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:41</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="contentinsetadjustmentbehavior"><span>content<wbr/>Inset<wbr/>Adjustment<wbr/>Behavior</span><a href="#contentinsetadjustmentbehavior" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">contentInsetAdjustmentBehavior</span><span class="tsd-signature-symbol">:</span> <a href="../enums/collectionview.ContentInsetAdjustmentBehavior.html" class="tsd-signature-type tsd-kind-enum">ContentInsetAdjustmentBehavior</a></div>
+<div class="tsd-comment tsd-typography"><p>iOS only.</p>
+</div><aside class="tsd-sources">
+<p>Inherited from CollectionViewProperties.contentInsetAdjustmentBehavior</p>
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:72</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="draggingview"><span>dragging<wbr/>View</span><a href="#draggingview" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">draggingView</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">View</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.draggingView</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:174</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:195</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="estimateditemsize"><span>estimated<wbr/>Item<wbr/>Size</span><a href="#estimateditemsize" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">estimatedItemSize</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
+<div class="tsd-comment tsd-typography"><p>iOS only.</p>
+</div><aside class="tsd-sources">
+<p>Inherited from CollectionViewProperties.estimatedItemSize</p>
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:74</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="horizontalspacing"><span>horizontal<wbr/>Spacing</span><a href="#horizontalspacing" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">horizontalSpacing</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">LengthType</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.horizontalSpacing</p>
+<p>Inherited from CollectionViewProperties.horizontalSpacing</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:62</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:43</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="isbounceenabled"><span>is<wbr/>Bounce<wbr/>Enabled</span><a href="#isbounceenabled" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">isBounceEnabled</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.isBounceEnabled</p>
+<p>Inherited from CollectionViewProperties.isBounceEnabled</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:51</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:36</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isitemssourcein"><span>is<wbr/>Items<wbr/>Source<wbr/>In</span><a href="#isitemssourcein" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">isItemsSourceIn</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.isItemsSourceIn</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:58</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:101</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="isscrollenabled"><span>is<wbr/>Scroll<wbr/>Enabled</span><a href="#isscrollenabled" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">isScrollEnabled</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.isScrollEnabled</p>
+<p>Inherited from CollectionViewProperties.isScrollEnabled</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:52</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:37</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="itemidgenerator"><span>item<wbr/>Id<wbr/>Generator</span><a href="#itemidgenerator" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">itemIdGenerator</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">item</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">index</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">items</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
+<p>Inherited from CollectionViewProperties.itemIdGenerator</p>
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:46</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="itemoverlap"><span>item<wbr/>Overlap</span><a href="#itemoverlap" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemOverlap</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">item</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">index</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">]</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.itemOverlap</p>
+<p>Inherited from CollectionViewProperties.itemOverlap</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:64</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:45</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="items"><span>items</span><a href="#items" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">items</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">[]</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">ItemsSource</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.items</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:119</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:140</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemtemplate"><span>item<wbr/>Template</span><a href="#itemtemplate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemTemplate</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">Template</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.itemTemplate</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:55</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:98</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemtemplates"><span>item<wbr/>Templates</span><a href="#itemtemplates" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemTemplates</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">KeyedTemplate</span><span class="tsd-signature-symbol">[]</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.itemTemplates</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:56</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:99</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemtemplateselector"><span>item<wbr/>Template<wbr/>Selector</span><a href="#itemtemplateselector" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemTemplateSelector</span><span class="tsd-signature-symbol">:</span><br/>    <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">string</span><br/>    <span class="tsd-signature-symbol">|</span> (<span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">item</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">index</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">items</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">string</span>)</div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.itemTemplateSelector</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:57</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:100</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="layoutstyle"><span>layout<wbr/>Style</span><a href="#layoutstyle" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">layoutStyle</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.layoutStyle</p>
+<p>Inherited from CollectionViewProperties.layoutStyle</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:86</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:106</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="loadmorethreshold"><span>load<wbr/>More<wbr/>Threshold</span><a href="#loadmorethreshold" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">loadMoreThreshold</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.loadMoreThreshold</p>
+<p>Inherited from CollectionViewProperties.loadMoreThreshold</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:69</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:47</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="mousedragscroll"><span>mouse<wbr/>Drag<wbr/>Scroll</span><a href="#mousedragscroll" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">mouseDragScroll</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 <div class="tsd-comment tsd-typography"><p>Mac Catalyst only. Scroll with click+drag, like a touch screen. True by default.</p>
 </div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.mouseDragScroll</p>
+<p>Inherited from CollectionViewProperties.mouseDragScroll</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:83</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:64</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="nestedscrollingenabled"><span>nested<wbr/>Scrolling<wbr/>Enabled</span><a href="#nestedscrollingenabled" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">nestedScrollingEnabled</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
+<div class="tsd-comment tsd-typography"><p>Android only.</p>
+</div><aside class="tsd-sources">
+<p>Inherited from CollectionViewProperties.nestedScrollingEnabled</p>
+<ul>
+<li>Defined in packages/collectionview/index-common.d.ts:68</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onitemoverlapchanged"><span>on<wbr/>Item<wbr/>Overlap<wbr/>Changed</span><a href="#onitemoverlapchanged" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">onItemOverlapChanged</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">oldValue</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">newValue</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">void</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onItemOverlapChanged</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:164</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:185</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onspansizechanged"><span>on<wbr/>Span<wbr/>Size<wbr/>Changed</span><a href="#onspansizechanged" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">onSpanSizeChanged</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">oldValue</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">newValue</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">void</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onSpanSizeChanged</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:163</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:184</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="orientation"><span>orientation</span><a href="#orientation" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">orientation</span><span class="tsd-signature-symbol">:</span> <a href="../types/collectionview.Orientation.html" class="tsd-signature-type tsd-kind-type-alias">Orientation</a></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.orientation</p>
+<p>Inherited from CollectionViewProperties.orientation</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:54</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:39</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="plugins"><span>plugins</span><a href="#plugins" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">plugins</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.plugins</p>
+<p>Inherited from CollectionViewProperties.plugins</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:87</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:107</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="reorderenabled"><span>reorder<wbr/>Enabled</span><a href="#reorderenabled" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">reorderEnabled</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.reorderEnabled</p>
+<p>Inherited from CollectionViewProperties.reorderEnabled</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:71</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:49</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="reorderlongpressenabled"><span>reorder<wbr/>Long<wbr/>Press<wbr/>Enabled</span><a href="#reorderlongpressenabled" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">reorderLongPressEnabled</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.reorderLongPressEnabled</p>
+<p>Inherited from CollectionViewProperties.reorderLongPressEnabled</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:76</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:54</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="reverselayout"><span>reverse<wbr/>Layout</span><a href="#reverselayout" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">reverseLayout</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.reverseLayout</p>
+<p>Inherited from CollectionViewProperties.reverseLayout</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:53</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:38</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="rowheight"><span>row<wbr/>Height</span><a href="#rowheight" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">rowHeight</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">CoreTypesLength</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.rowHeight</p>
+<p>Inherited from CollectionViewProperties.rowHeight</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:59</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:40</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="scrollbarindicatorvisible"><span>scroll<wbr/>Bar<wbr/>Indicator<wbr/>Visible</span><a href="#scrollbarindicatorvisible" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">scrollBarIndicatorVisible</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.scrollBarIndicatorVisible</p>
+<p>Inherited from CollectionViewProperties.scrollBarIndicatorVisible</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:85</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:55</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="scrolloffset"><span>scroll<wbr/>Offset</span><a href="#scrolloffset" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">scrollOffset</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.scrollOffset</p>
+<p>Inherited from CollectionViewProperties.scrollOffset</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:70</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:48</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="spansize"><span>span<wbr/>Size</span><a href="#spansize" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">spanSize</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">item</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">index</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.spanSize</p>
+<p>Inherited from CollectionViewProperties.spanSize</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:63</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:44</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="verticalspacing"><span>vertical<wbr/>Spacing</span><a href="#verticalspacing" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">verticalSpacing</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">LengthType</span></div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.verticalSpacing</p>
+<p>Inherited from CollectionViewProperties.verticalSpacing</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:61</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:42</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="wheelscroll"><span>wheel<wbr/>Scroll</span><a href="#wheelscroll" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">wheelScroll</span><span class="tsd-signature-symbol">:</span> <a href="../types/collectionview.WheelScrollMode.html" class="tsd-signature-type tsd-kind-type-alias">WheelScrollMode</a></div>
 <div class="tsd-comment tsd-typography"><p>Mac Catalyst only. What a horizontal collectionview does with the vertical mouse wheel:
 'always' scrolls horizontally, 'never' leaves it to the parent, 'auto' (default) scrolls horizontally
 unless an ancestor scroll view can scroll vertically.</p>
 </div><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.wheelScroll</p>
+<p>Inherited from CollectionViewProperties.wheelScroll</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:81</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:62</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="bindedevent"><code class="tsd-tag">Static</code><span>binded<wbr/>Event</span><a href="#bindedevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">bindedEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:37</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:84</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="datapopulatedevent"><code class="tsd-tag">Static</code><span>data<wbr/>Populated<wbr/>Event</span><a href="#datapopulatedevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">dataPopulatedEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:48</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:95</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="displayitemevent"><code class="tsd-tag">Static</code><span>display<wbr/>Item<wbr/>Event</span><a href="#displayitemevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">displayItemEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:42</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:89</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemdisposingevent"><code class="tsd-tag">Static</code><span>item<wbr/>Disposing<wbr/>Event</span><a href="#itemdisposingevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemDisposingEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:36</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:83</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemloadingevent"><code class="tsd-tag">Static</code><span>item<wbr/>Loading<wbr/>Event</span><a href="#itemloadingevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemLoadingEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:34</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:81</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemrecyclingevent"><code class="tsd-tag">Static</code><span>item<wbr/>Recycling<wbr/>Event</span><a href="#itemrecyclingevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemRecyclingEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:35</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:82</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemreordercheckevent"><code class="tsd-tag">Static</code><span>item<wbr/>Reorder<wbr/>Check<wbr/>Event</span><a href="#itemreordercheckevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemReorderCheckEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:44</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:91</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemreorderedevent"><code class="tsd-tag">Static</code><span>item<wbr/>Reordered<wbr/>Event</span><a href="#itemreorderedevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemReorderedEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:43</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:90</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemreorderstartedevent"><code class="tsd-tag">Static</code><span>item<wbr/>Reorder<wbr/>Started<wbr/>Event</span><a href="#itemreorderstartedevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemReorderStartedEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:46</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:93</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemreorderstartingevent"><code class="tsd-tag">Static</code><span>item<wbr/>Reorder<wbr/>Starting<wbr/>Event</span><a href="#itemreorderstartingevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemReorderStartingEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:45</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:92</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemtapevent"><code class="tsd-tag">Static</code><span>item<wbr/>Tap<wbr/>Event</span><a href="#itemtapevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">itemTapEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:41</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:88</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="knownfunctions"><code class="tsd-tag">Static</code><span>known<wbr/>Functions</span><a href="#knownfunctions" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">knownFunctions</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:49</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:96</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="layoutstyles"><code class="tsd-tag">Static</code><span>layout<wbr/>Styles</span><a href="#layoutstyles" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">layoutStyles</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span><br/>    <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">k</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">createDelegate</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Function</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">createLayout</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Function</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:92</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:113</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="loadmoreitemsevent"><code class="tsd-tag">Static</code><span>load<wbr/>More<wbr/>Items<wbr/>Event</span><a href="#loadmoreitemsevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">loadMoreItemsEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:47</li></ul></aside></section>
-<section class="tsd-panel tsd-member">
+<li>Defined in packages/collectionview/index-common.d.ts:94</li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="plugins-1"><code class="tsd-tag">Static</code><span>plugins</span><a href="#plugins-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">plugins</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">k</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="../interfaces/collectionview.Plugin.html" class="tsd-signature-type tsd-kind-interface">Plugin</a> <span class="tsd-signature-symbol">}</span></div><aside class="tsd-sources">
+<p>Inherited from CollectionViewProperties.plugins</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:88</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:109</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="scrollendevent"><code class="tsd-tag">Static</code><span>scroll<wbr/>End<wbr/>Event</span><a href="#scrollendevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">scrollEndEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:40</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:87</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="scrollevent"><code class="tsd-tag">Static</code><span>scroll<wbr/>Event</span><a href="#scrollevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">scrollEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:38</li></ul></aside></section>
+<li>Defined in packages/collectionview/index-common.d.ts:85</li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="scrollstartevent"><code class="tsd-tag">Static</code><span>scroll<wbr/>Start<wbr/>Event</span><a href="#scrollstartevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">scrollStartEvent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:39</li></ul></aside></section></section></details>
+<li>Defined in packages/collectionview/index-common.d.ts:86</li></ul></aside></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Accessors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="accessors-1">Accessors<a href="#accessors-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -549,9 +581,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature" id="currentitemscurrentitems"><span class="tsd-signature-keyword">get</span> <span class="tsd-kind-get-signature">currentItems</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.currentItems</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:124</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:145</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="itemviewloader"><span>item<wbr/>View<wbr/>Loader</span><a href="#itemviewloader" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -559,9 +590,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature" id="itemviewloaderitemviewloader"><span class="tsd-signature-keyword">get</span> <span class="tsd-kind-get-signature">itemViewLoader</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.itemViewLoader</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:132</li></ul></aside></div></li>
+<li>Defined in packages/collectionview/index-common.d.ts:153</li></ul></aside></div></li>
 <li>
 <div class="tsd-signature" id="itemviewloaderitemviewloader-1"><span class="tsd-signature-keyword">set</span> <span class="tsd-kind-set-signature">itemViewLoader</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">value</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span></div>
 <div class="tsd-description">
@@ -570,9 +600,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">value</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.itemViewLoader</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:133</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:154</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="padding"><span>padding</span><a href="#padding" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -580,9 +609,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature" id="paddingpadding"><span class="tsd-signature-keyword">get</span> <span class="tsd-kind-get-signature">padding</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">LengthDipUnit</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">LengthPxUnit</span></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">LengthDipUnit</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">LengthPxUnit</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.padding</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:134</li></ul></aside></div></li>
+<li>Defined in packages/collectionview/index-common.d.ts:155</li></ul></aside></div></li>
 <li>
 <div class="tsd-signature" id="paddingpadding-1"><span class="tsd-signature-keyword">set</span> <span class="tsd-kind-set-signature">padding</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">value</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">LengthDipUnit</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">LengthPxUnit</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span></div>
 <div class="tsd-description">
@@ -591,9 +619,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">value</span>: <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">LengthDipUnit</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">LengthPxUnit</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.padding</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:135</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:156</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="paddingbottom"><span>padding<wbr/>Bottom</span><a href="#paddingbottom" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -601,9 +628,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature" id="paddingbottompaddingbottom"><span class="tsd-signature-keyword">get</span> <span class="tsd-kind-get-signature">paddingBottom</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">LengthType</span></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">LengthType</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.paddingBottom</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:140</li></ul></aside></div></li>
+<li>Defined in packages/collectionview/index-common.d.ts:161</li></ul></aside></div></li>
 <li>
 <div class="tsd-signature" id="paddingbottompaddingbottom-1"><span class="tsd-signature-keyword">set</span> <span class="tsd-kind-set-signature">paddingBottom</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">value</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">LengthType</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span></div>
 <div class="tsd-description">
@@ -612,9 +638,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">value</span>: <span class="tsd-signature-type">LengthType</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.paddingBottom</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:141</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:162</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="paddingleft"><span>padding<wbr/>Left</span><a href="#paddingleft" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -622,9 +647,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature" id="paddingleftpaddingleft"><span class="tsd-signature-keyword">get</span> <span class="tsd-kind-get-signature">paddingLeft</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">LengthType</span></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">LengthType</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.paddingLeft</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:142</li></ul></aside></div></li>
+<li>Defined in packages/collectionview/index-common.d.ts:163</li></ul></aside></div></li>
 <li>
 <div class="tsd-signature" id="paddingleftpaddingleft-1"><span class="tsd-signature-keyword">set</span> <span class="tsd-kind-set-signature">paddingLeft</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">value</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">LengthType</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span></div>
 <div class="tsd-description">
@@ -633,9 +657,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">value</span>: <span class="tsd-signature-type">LengthType</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.paddingLeft</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:143</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:164</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="paddingright"><span>padding<wbr/>Right</span><a href="#paddingright" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -643,9 +666,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature" id="paddingrightpaddingright"><span class="tsd-signature-keyword">get</span> <span class="tsd-kind-get-signature">paddingRight</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">LengthType</span></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">LengthType</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.paddingRight</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:138</li></ul></aside></div></li>
+<li>Defined in packages/collectionview/index-common.d.ts:159</li></ul></aside></div></li>
 <li>
 <div class="tsd-signature" id="paddingrightpaddingright-1"><span class="tsd-signature-keyword">set</span> <span class="tsd-kind-set-signature">paddingRight</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">value</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">LengthType</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span></div>
 <div class="tsd-description">
@@ -654,9 +676,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">value</span>: <span class="tsd-signature-type">LengthType</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.paddingRight</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:139</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:160</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="paddingtop"><span>padding<wbr/>Top</span><a href="#paddingtop" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -664,9 +685,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature" id="paddingtoppaddingtop"><span class="tsd-signature-keyword">get</span> <span class="tsd-kind-get-signature">paddingTop</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">LengthType</span></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">LengthType</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.paddingTop</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:136</li></ul></aside></div></li>
+<li>Defined in packages/collectionview/index-common.d.ts:157</li></ul></aside></div></li>
 <li>
 <div class="tsd-signature" id="paddingtoppaddingtop-1"><span class="tsd-signature-keyword">set</span> <span class="tsd-kind-set-signature">paddingTop</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">value</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">LengthType</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span></div>
 <div class="tsd-description">
@@ -675,9 +695,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">value</span>: <span class="tsd-signature-type">LengthType</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.paddingTop</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:137</li></ul></aside></div></li></ul></section></section></details>
+<li>Defined in packages/collectionview/index-common.d.ts:158</li></ul></aside></div></li></ul></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -694,9 +713,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">newPosition</span>: <span class="tsd-signature-type">any</span></span></li>
 <li><span><span class="tsd-kind-parameter">item</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._callItemReorderedEvent</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:175</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:196</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="_canreordertoposition"><span>_<wbr/>can<wbr/>Reorder<wbr/>To<wbr/>Position</span><a href="#_canreordertoposition" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -710,9 +728,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">newPosition</span>: <span class="tsd-signature-type">any</span></span></li>
 <li><span><span class="tsd-kind-parameter">item</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._canReorderToPosition</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:176</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:197</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="_getdefaultitemcontent"><span>_<wbr/>get<wbr/>Default<wbr/>Item<wbr/>Content</span><a href="#_getdefaultitemcontent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -720,9 +737,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature tsd-anchor-link" id="_getdefaultitemcontent-1"><span class="tsd-kind-call-signature">_getDefaultItemContent</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Label</span><a href="#_getdefaultitemcontent-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Label</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._getDefaultItemContent</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:145</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:166</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="_oncolwidthpropertychanged"><span>_<wbr/>on<wbr/>Col<wbr/>Width<wbr/>Property<wbr/>Changed</span><a href="#_oncolwidthpropertychanged" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -735,9 +751,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">oldValue</span>: <span class="tsd-signature-type">PercentLengthType</span></span></li>
 <li><span><span class="tsd-kind-parameter">newValue</span>: <span class="tsd-signature-type">PercentLengthType</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._onColWidthPropertyChanged</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:129</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:150</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="_onrowheightpropertychanged"><span>_<wbr/>on<wbr/>Row<wbr/>Height<wbr/>Property<wbr/>Changed</span><a href="#_onrowheightpropertychanged" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -750,9 +765,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">oldValue</span>: <span class="tsd-signature-type">PercentLengthType</span></span></li>
 <li><span><span class="tsd-kind-parameter">newValue</span>: <span class="tsd-signature-type">PercentLengthType</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._onRowHeightPropertyChanged</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:128</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:149</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="_prepareitem"><span>_<wbr/>prepare<wbr/>Item</span><a href="#_prepareitem" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -765,9 +779,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">view</span>: <span class="tsd-signature-type">View</span></span></li>
 <li><span><span class="tsd-kind-parameter">index</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._prepareItem</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:120</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:141</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="_reorderiteminsource"><span>_<wbr/>reorder<wbr/>Item<wbr/>In<wbr/>Source</span><a href="#_reorderiteminsource" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -781,9 +794,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">newPosition</span>: <span class="tsd-signature-type">number</span></span></li>
 <li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">callEvents</span>: <span class="tsd-signature-type">boolean</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition._reorderItemInSource</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:177</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:198</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="addtemplate"><span>add<wbr/>Template</span><a href="#addtemplate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -796,9 +808,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">key</span>: <span class="tsd-signature-type">any</span></span></li>
 <li><span><span class="tsd-kind-parameter">t</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.addTemplate</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:156</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:177</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="computespancount"><span>compute<wbr/>Span<wbr/>Count</span><a href="#computespancount" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -806,9 +817,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature tsd-anchor-link" id="computespancount-1"><span class="tsd-kind-call-signature">computeSpanCount</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><a href="#computespancount-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.computeSpanCount</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:127</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:148</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="eachchildasync"><code class="tsd-tag">Abstract</code><span>each<wbr/>Child<wbr/>Async</span><a href="#eachchildasync" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -820,9 +830,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">callback</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.eachChildAsync</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:110</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:131</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="findfirstvisibleitemindex"><code class="tsd-tag">Abstract</code><span>find<wbr/>First<wbr/>Visible<wbr/>Item<wbr/>Index</span><a href="#findfirstvisibleitemindex" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -830,9 +839,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature tsd-anchor-link" id="findfirstvisibleitemindex-1"><span class="tsd-kind-call-signature">findFirstVisibleItemIndex</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><a href="#findfirstvisibleitemindex-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.findFirstVisibleItemIndex</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:113</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:134</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="findlastvisibleitemindex"><code class="tsd-tag">Abstract</code><span>find<wbr/>Last<wbr/>Visible<wbr/>Item<wbr/>Index</span><a href="#findlastvisibleitemindex" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -840,9 +848,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature tsd-anchor-link" id="findlastvisibleitemindex-1"><span class="tsd-kind-call-signature">findLastVisibleItemIndex</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><a href="#findlastvisibleitemindex-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.findLastVisibleItemIndex</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:114</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:135</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="geteffectiverowheightforindex"><span>get<wbr/>Effective<wbr/>Row<wbr/>Height<wbr/>For<wbr/>Index</span><a href="#geteffectiverowheightforindex" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -854,9 +861,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">index</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.getEffectiveRowHeightForIndex</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:107</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:128</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getitemarrayatindex"><span>get<wbr/>Item<wbr/>Array<wbr/>At<wbr/>Index</span><a href="#getitemarrayatindex" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -868,9 +874,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">index</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.getItemArrayAtIndex</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:161</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:182</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getitematindex"><span>get<wbr/>Item<wbr/>At<wbr/>Index</span><a href="#getitematindex" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -882,9 +887,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">index</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.getItemAtIndex</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:125</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:146</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getitemsourceatindex"><span>get<wbr/>Item<wbr/>Source<wbr/>At<wbr/>Index</span><a href="#getitemsourceatindex" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -896,9 +900,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">index</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.getItemSourceAtIndex</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:160</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:181</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="gettemplatefromselector"><span>get<wbr/>Template<wbr/>From<wbr/>Selector</span><a href="#gettemplatefromselector" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -910,9 +913,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">templateKey</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">KeyedTemplate</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.getTemplateFromSelector</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:146</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:167</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getviewforitematindex"><code class="tsd-tag">Abstract</code><span>get<wbr/>View<wbr/>For<wbr/>Item<wbr/>At<wbr/>Index</span><a href="#getviewforitematindex" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -924,9 +926,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">index</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">View</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.getViewForItemAtIndex</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:172</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:193</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getviewforviewtype"><span>get<wbr/>View<wbr/>For<wbr/>View<wbr/>Type</span><a href="#getviewforviewtype" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -939,9 +940,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">viewType</span>: <span class="tsd-signature-type">ListViewViewTypes</span></span></li>
 <li><span><span class="tsd-kind-parameter">templateKey</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.getViewForViewType</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:147</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:168</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ishorizontal"><span>is<wbr/>Horizontal</span><a href="#ishorizontal" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -949,9 +949,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature tsd-anchor-link" id="ishorizontal-1"><span class="tsd-kind-call-signature">isHorizontal</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><a href="#ishorizontal-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.isHorizontal</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:126</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:147</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isitematindexvisible"><code class="tsd-tag">Abstract</code><span>is<wbr/>Item<wbr/>At<wbr/>Index<wbr/>Visible</span><a href="#isitematindexvisible" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -963,9 +962,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">index</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.isItemAtIndexVisible</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:112</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:133</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="notifyforitematindex"><span>notify<wbr/>For<wbr/>Item<wbr/>At<wbr/>Index</span><a href="#notifyforitematindex" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -981,9 +979,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">bindingContext</span>: <span class="tsd-signature-type">any</span></span></li>
 <li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">native</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.notifyForItemAtIndex</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:108</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:129</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="notifyloading"><span>notify<wbr/>Loading</span><a href="#notifyloading" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -995,9 +992,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">args</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.notifyLoading</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:121</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:142</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onitemidgeneratorchanged"><span>on<wbr/>Item<wbr/>Id<wbr/>Generator<wbr/>Changed</span><a href="#onitemidgeneratorchanged" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1010,9 +1006,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">oldValue</span>: <span class="tsd-signature-type">any</span></span></li>
 <li><span><span class="tsd-kind-parameter">newValue</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onItemIdGeneratorChanged</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:153</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:174</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onitemschanged"><span>on<wbr/>Items<wbr/>Changed</span><a href="#onitemschanged" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1025,9 +1020,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">oldValue</span>: <span class="tsd-signature-type">any</span></span></li>
 <li><span><span class="tsd-kind-parameter">newValue</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onItemsChanged</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:162</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:183</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onitemtemplatechanged"><span>on<wbr/>Item<wbr/>Template<wbr/>Changed</span><a href="#onitemtemplatechanged" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1040,9 +1034,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">oldValue</span>: <span class="tsd-signature-type">any</span></span></li>
 <li><span><span class="tsd-kind-parameter">newValue</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onItemTemplateChanged</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:159</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:180</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onitemtemplateschanged"><span>on<wbr/>Item<wbr/>Templates<wbr/>Changed</span><a href="#onitemtemplateschanged" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1055,9 +1048,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">oldValue</span>: <span class="tsd-signature-type">any</span></span></li>
 <li><span><span class="tsd-kind-parameter">newValue</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onItemTemplatesChanged</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:158</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:179</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onitemtemplateselectorchanged"><span>on<wbr/>Item<wbr/>Template<wbr/>Selector<wbr/>Changed</span><a href="#onitemtemplateselectorchanged" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1070,9 +1062,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <li><span><span class="tsd-kind-parameter">oldValue</span>: <span class="tsd-signature-type">any</span></span></li>
 <li><span><span class="tsd-kind-parameter">newValue</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onItemTemplateSelectorChanged</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:150</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:171</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onitemviewloaderchanged"><span>on<wbr/>Item<wbr/>View<wbr/>Loader<wbr/>Changed</span><a href="#onitemviewloaderchanged" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1080,9 +1071,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature tsd-anchor-link" id="onitemviewloaderchanged-1"><span class="tsd-kind-call-signature">onItemViewLoaderChanged</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><a href="#onitemviewloaderchanged-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onItemViewLoaderChanged</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:130</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:151</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onloaded"><span>on<wbr/>Loaded</span><a href="#onloaded" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1090,10 +1080,8 @@ unless an ancestor scroll view can scroll vertically.</p>
 <div class="tsd-signature tsd-anchor-link" id="onloaded-1"><span class="tsd-kind-call-signature">onLoaded</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><a href="#onloaded-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onLoaded</p>
-<p>Overrides View.onLoaded</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:166</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:187</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onmeasure"><span>on<wbr/>Measure</span><a href="#onmeasure" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1113,10 +1101,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <div class="tsd-comment tsd-typography"><p>vertical space requirements as imposed by the parent. The requirements are encoded with View.MeasureSpec.</p>
 </div></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onMeasure</p>
-<p>Overrides View.onMeasure</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:118</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:139</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onsourcecollectionchanged"><span>on<wbr/>Source<wbr/>Collection<wbr/>Changed</span><a href="#onsourcecollectionchanged" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1128,9 +1114,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">event</span>: <span class="tsd-signature-type">ChangedData</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">&gt;</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onSourceCollectionChanged</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:167</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:188</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="onsourcecollectionchangedinternal"><span>on<wbr/>Source<wbr/>Collection<wbr/>Changed<wbr/>Internal</span><a href="#onsourcecollectionchangedinternal" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1142,9 +1127,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">event</span>: <span class="tsd-signature-type">ChangedData</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">any</span><span class="tsd-signature-symbol">&gt;</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onSourceCollectionChangedInternal</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:168</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:189</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ontemplateadded"><span>on<wbr/>Template<wbr/>Added</span><a href="#ontemplateadded" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1156,9 +1140,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">t</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onTemplateAdded</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:154</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:175</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ontemplateremoved"><span>on<wbr/>Template<wbr/>Removed</span><a href="#ontemplateremoved" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1170,9 +1153,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">key</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.onTemplateRemoved</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:155</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:176</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="refresh"><code class="tsd-tag">Abstract</code><span>refresh</span><a href="#refresh" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1180,9 +1162,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <div class="tsd-signature tsd-anchor-link" id="refresh-1"><span class="tsd-kind-call-signature">refresh</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><a href="#refresh-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.refresh</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:109</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:130</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="refreshvisibleitems"><code class="tsd-tag">Abstract</code><span>refresh<wbr/>Visible<wbr/>Items</span><a href="#refreshvisibleitems" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1190,9 +1171,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <div class="tsd-signature tsd-anchor-link" id="refreshvisibleitems-1"><span class="tsd-kind-call-signature">refreshVisibleItems</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">any</span><a href="#refreshvisibleitems-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.refreshVisibleItems</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:111</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:132</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="removetemplate"><span>remove<wbr/>Template</span><a href="#removetemplate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1204,9 +1184,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">key</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.removeTemplate</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:157</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:178</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="resolvetemplateview"><span>resolve<wbr/>Template<wbr/>View</span><a href="#resolvetemplateview" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1218,9 +1197,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">template</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">View</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.resolveTemplateView</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:144</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:165</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="resumeupdates"><span>resume<wbr/>Updates</span><a href="#resumeupdates" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1232,9 +1210,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">refresh</span>: <span class="tsd-signature-type">boolean</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.resumeUpdates</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:171</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:192</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="scrolltoindex"><code class="tsd-tag">Abstract</code><span>scroll<wbr/>To<wbr/>Index</span><a href="#scrolltoindex" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1247,9 +1224,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <li><span><span class="tsd-kind-parameter">index</span>: <span class="tsd-signature-type">number</span></span></li>
 <li><span><span class="tsd-kind-parameter">animated</span>: <span class="tsd-signature-type">boolean</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.scrollToIndex</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:115</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:136</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="scrolltooffset"><code class="tsd-tag">Abstract</code><span>scroll<wbr/>To<wbr/>Offset</span><a href="#scrolltooffset" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1262,9 +1238,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <li><span><span class="tsd-kind-parameter">value</span>: <span class="tsd-signature-type">number</span></span></li>
 <li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">animated</span>: <span class="tsd-signature-type">boolean</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.scrollToOffset</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:116</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:137</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="settemplaterowheight"><span>set<wbr/>Template<wbr/>Row<wbr/>Height</span><a href="#settemplaterowheight" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1277,9 +1252,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <li><span><span class="tsd-kind-parameter">key</span>: <span class="tsd-signature-type">string</span></span></li>
 <li><span><span class="tsd-kind-parameter">value</span>: <span class="tsd-signature-type">any</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.setTemplateRowHeight</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:106</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:127</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="shouldmoveitematindex"><span>should<wbr/>Move<wbr/>Item<wbr/>At<wbr/>Index</span><a href="#shouldmoveitematindex" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1291,9 +1265,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">index</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.shouldMoveItemAtIndex</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:178</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:199</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="startdragging"><code class="tsd-tag">Abstract</code><span>start<wbr/>Dragging</span><a href="#startdragging" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1305,9 +1278,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">index</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">any</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.startDragging</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:173</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:194</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="suspendupdates"><span>suspend<wbr/>Updates</span><a href="#suspendupdates" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1315,9 +1287,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <div class="tsd-signature tsd-anchor-link" id="suspendupdates-1"><span class="tsd-kind-call-signature">suspendUpdates</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><a href="#suspendupdates-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.suspendUpdates</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:169</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:190</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected">
 <h3 class="tsd-anchor-link" id="updateinnersize"><code class="tsd-tag">Protected</code><span>update<wbr/>Inner<wbr/>Size</span><a href="#updateinnersize" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected">
@@ -1325,9 +1296,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <div class="tsd-signature tsd-anchor-link" id="updateinnersize-1"><span class="tsd-kind-call-signature">updateInnerSize</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><a href="#updateinnersize-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.updateInnerSize</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:117</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:138</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="updatessuspended"><span>updates<wbr/>Suspended</span><a href="#updatessuspended" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1335,9 +1305,8 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <div class="tsd-signature tsd-anchor-link" id="updatessuspended-1"><span class="tsd-kind-call-signature">updatesSuspended</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><a href="#updatessuspended-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
-<p>Implementation of CollectionViewDefinition.updatesSuspended</p>
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:170</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:191</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="registerlayoutstyle"><code class="tsd-tag">Static</code><span>register<wbr/>Layout<wbr/>Style</span><a href="#registerlayoutstyle" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1351,7 +1320,7 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <li><span><span class="tsd-kind-parameter">generator</span>: <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">createDelegate</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Function</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">createLayout</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Function</span> <span class="tsd-signature-symbol">}</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:98</li></ul></aside></div></li></ul></section>
+<li>Defined in packages/collectionview/index-common.d.ts:119</li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="registerplugin"><code class="tsd-tag">Static</code><span>register<wbr/>Plugin</span><a href="#registerplugin" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1365,7 +1334,7 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <li><span><span class="tsd-kind-parameter">plugin</span>: <a href="../interfaces/collectionview.Plugin.html" class="tsd-signature-type tsd-kind-interface">Plugin</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in packages/collectionview/index-common.d.ts:91</li></ul></aside></div></li></ul></section></section></details></div>
+<li>Defined in packages/collectionview/index-common.d.ts:112</li></ul></aside></div></li></ul></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
@@ -1383,7 +1352,7 @@ When overriding this method, you must call setMeasuredDimension(int, int) to sto
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Constructors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Constructors</summary>
 <div><a href="#constructor"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Constructor"><use href="../assets/icons.svg#icon-512"></use></svg><span>constructor</span></a></div></details>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Properties"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Properties</summary>
-<div><a href="#_dataupdatessuspended" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>data<wbr/>Updates<wbr/>Suspended</span></a><a href="#_defaulttemplate" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>default<wbr/>Template</span></a><a href="#_effectivecolwidth"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>effective<wbr/>Col<wbr/>Width</span></a><a href="#_effectiverowheight"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>effective<wbr/>Row<wbr/>Height</span></a><a href="#_frozenitems"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>frozen<wbr/>Items</span></a><a href="#_innerheight"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>inner<wbr/>Height</span></a><a href="#_innerwidth"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>inner<wbr/>Width</span></a><a href="#_isdatadirty"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>is<wbr/>Data<wbr/>Dirty</span></a><a href="#_itemidgenerator"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>item<wbr/>Id<wbr/>Generator</span></a><a href="#_itemtemplateselector"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>item<wbr/>Template<wbr/>Selector</span></a><a href="#_itemtemplatesinternal" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>item<wbr/>Templates<wbr/>Internal</span></a><a href="#_itemviewloader"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>item<wbr/>View<wbr/>Loader</span></a><a href="#_replaceditems"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>replaced<wbr/>Items</span></a><a href="#_templaterowheights" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>template<wbr/>Row<wbr/>Heights</span></a><a href="#allowcsspropagation"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>allow<wbr/>Css<wbr/>Propagation</span></a><a href="#autoreloaditemonlayout"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>auto<wbr/>Reload<wbr/>Item<wbr/>On<wbr/>Layout</span></a><a href="#colwidth"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>col<wbr/>Width</span></a><a href="#draggingview"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>dragging<wbr/>View</span></a><a href="#horizontalspacing"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>horizontal<wbr/>Spacing</span></a><a href="#isbounceenabled"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>is<wbr/>Bounce<wbr/>Enabled</span></a><a href="#isitemssourcein"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>is<wbr/>Items<wbr/>Source<wbr/>In</span></a><a href="#isscrollenabled"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>is<wbr/>Scroll<wbr/>Enabled</span></a><a href="#itemoverlap"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Overlap</span></a><a href="#items"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>items</span></a><a href="#itemtemplate"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Template</span></a><a href="#itemtemplates"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Templates</span></a><a href="#itemtemplateselector"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Template<wbr/>Selector</span></a><a href="#layoutstyle"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>layout<wbr/>Style</span></a><a href="#loadmorethreshold"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>load<wbr/>More<wbr/>Threshold</span></a><a href="#mousedragscroll"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>mouse<wbr/>Drag<wbr/>Scroll</span></a><a href="#onitemoverlapchanged"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>on<wbr/>Item<wbr/>Overlap<wbr/>Changed</span></a><a href="#onspansizechanged"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>on<wbr/>Span<wbr/>Size<wbr/>Changed</span></a><a href="#orientation"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>orientation</span></a><a href="#plugins"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>plugins</span></a><a href="#reorderenabled"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reorder<wbr/>Enabled</span></a><a href="#reorderlongpressenabled"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reorder<wbr/>Long<wbr/>Press<wbr/>Enabled</span></a><a href="#reverselayout"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reverse<wbr/>Layout</span></a><a href="#rowheight"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>row<wbr/>Height</span></a><a href="#scrollbarindicatorvisible"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Bar<wbr/>Indicator<wbr/>Visible</span></a><a href="#scrolloffset"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Offset</span></a><a href="#spansize"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>span<wbr/>Size</span></a><a href="#verticalspacing"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>vertical<wbr/>Spacing</span></a><a href="#wheelscroll"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>wheel<wbr/>Scroll</span></a><a href="#bindedevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>binded<wbr/>Event</span></a><a href="#datapopulatedevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>data<wbr/>Populated<wbr/>Event</span></a><a href="#displayitemevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>display<wbr/>Item<wbr/>Event</span></a><a href="#itemdisposingevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Disposing<wbr/>Event</span></a><a href="#itemloadingevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Loading<wbr/>Event</span></a><a href="#itemrecyclingevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Recycling<wbr/>Event</span></a><a href="#itemreordercheckevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Reorder<wbr/>Check<wbr/>Event</span></a><a href="#itemreorderedevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Reordered<wbr/>Event</span></a><a href="#itemreorderstartedevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Reorder<wbr/>Started<wbr/>Event</span></a><a href="#itemreorderstartingevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Reorder<wbr/>Starting<wbr/>Event</span></a><a href="#itemtapevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Tap<wbr/>Event</span></a><a href="#knownfunctions"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>known<wbr/>Functions</span></a><a href="#layoutstyles"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>layout<wbr/>Styles</span></a><a href="#loadmoreitemsevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>load<wbr/>More<wbr/>Items<wbr/>Event</span></a><a href="#plugins-1"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>plugins</span></a><a href="#scrollendevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>End<wbr/>Event</span></a><a href="#scrollevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Event</span></a><a href="#scrollstartevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Start<wbr/>Event</span></a></div></details>
+<div><a href="#_dataupdatessuspended" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>data<wbr/>Updates<wbr/>Suspended</span></a><a href="#_defaulttemplate" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>default<wbr/>Template</span></a><a href="#_effectivecolwidth"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>effective<wbr/>Col<wbr/>Width</span></a><a href="#_effectiverowheight"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>effective<wbr/>Row<wbr/>Height</span></a><a href="#_frozenitems"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>frozen<wbr/>Items</span></a><a href="#_innerheight"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>inner<wbr/>Height</span></a><a href="#_innerwidth"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>inner<wbr/>Width</span></a><a href="#_isdatadirty"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>is<wbr/>Data<wbr/>Dirty</span></a><a href="#_itemidgenerator"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>item<wbr/>Id<wbr/>Generator</span></a><a href="#_itemtemplateselector"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>item<wbr/>Template<wbr/>Selector</span></a><a href="#_itemtemplatesinternal" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>item<wbr/>Templates<wbr/>Internal</span></a><a href="#_itemviewloader"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>item<wbr/>View<wbr/>Loader</span></a><a href="#_replaceditems"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>replaced<wbr/>Items</span></a><a href="#_templaterowheights" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>_<wbr/>template<wbr/>Row<wbr/>Heights</span></a><a href="#allowcsspropagation"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>allow<wbr/>Css<wbr/>Propagation</span></a><a href="#animateitemupdate" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>animate<wbr/>Item<wbr/>Update</span></a><a href="#autoreloaditemonlayout" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>auto<wbr/>Reload<wbr/>Item<wbr/>On<wbr/>Layout</span></a><a href="#autosize" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>auto<wbr/>Size</span></a><a href="#colwidth" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>col<wbr/>Width</span></a><a href="#contentinsetadjustmentbehavior" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>content<wbr/>Inset<wbr/>Adjustment<wbr/>Behavior</span></a><a href="#draggingview"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>dragging<wbr/>View</span></a><a href="#estimateditemsize" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>estimated<wbr/>Item<wbr/>Size</span></a><a href="#horizontalspacing" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>horizontal<wbr/>Spacing</span></a><a href="#isbounceenabled" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>is<wbr/>Bounce<wbr/>Enabled</span></a><a href="#isitemssourcein"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>is<wbr/>Items<wbr/>Source<wbr/>In</span></a><a href="#isscrollenabled" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>is<wbr/>Scroll<wbr/>Enabled</span></a><a href="#itemidgenerator" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Id<wbr/>Generator</span></a><a href="#itemoverlap" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Overlap</span></a><a href="#items"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>items</span></a><a href="#itemtemplate"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Template</span></a><a href="#itemtemplates"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Templates</span></a><a href="#itemtemplateselector"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Template<wbr/>Selector</span></a><a href="#layoutstyle" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>layout<wbr/>Style</span></a><a href="#loadmorethreshold" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>load<wbr/>More<wbr/>Threshold</span></a><a href="#mousedragscroll" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>mouse<wbr/>Drag<wbr/>Scroll</span></a><a href="#nestedscrollingenabled" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>nested<wbr/>Scrolling<wbr/>Enabled</span></a><a href="#onitemoverlapchanged"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>on<wbr/>Item<wbr/>Overlap<wbr/>Changed</span></a><a href="#onspansizechanged"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>on<wbr/>Span<wbr/>Size<wbr/>Changed</span></a><a href="#orientation" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>orientation</span></a><a href="#plugins" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>plugins</span></a><a href="#reorderenabled" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reorder<wbr/>Enabled</span></a><a href="#reorderlongpressenabled" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reorder<wbr/>Long<wbr/>Press<wbr/>Enabled</span></a><a href="#reverselayout" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>reverse<wbr/>Layout</span></a><a href="#rowheight" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>row<wbr/>Height</span></a><a href="#scrollbarindicatorvisible" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Bar<wbr/>Indicator<wbr/>Visible</span></a><a href="#scrolloffset" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Offset</span></a><a href="#spansize" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>span<wbr/>Size</span></a><a href="#verticalspacing" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>vertical<wbr/>Spacing</span></a><a href="#wheelscroll" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>wheel<wbr/>Scroll</span></a><a href="#bindedevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>binded<wbr/>Event</span></a><a href="#datapopulatedevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>data<wbr/>Populated<wbr/>Event</span></a><a href="#displayitemevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>display<wbr/>Item<wbr/>Event</span></a><a href="#itemdisposingevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Disposing<wbr/>Event</span></a><a href="#itemloadingevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Loading<wbr/>Event</span></a><a href="#itemrecyclingevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Recycling<wbr/>Event</span></a><a href="#itemreordercheckevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Reorder<wbr/>Check<wbr/>Event</span></a><a href="#itemreorderedevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Reordered<wbr/>Event</span></a><a href="#itemreorderstartedevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Reorder<wbr/>Started<wbr/>Event</span></a><a href="#itemreorderstartingevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Reorder<wbr/>Starting<wbr/>Event</span></a><a href="#itemtapevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>item<wbr/>Tap<wbr/>Event</span></a><a href="#knownfunctions"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>known<wbr/>Functions</span></a><a href="#layoutstyles"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>layout<wbr/>Styles</span></a><a href="#loadmoreitemsevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>load<wbr/>More<wbr/>Items<wbr/>Event</span></a><a href="#plugins-1" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>plugins</span></a><a href="#scrollendevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>End<wbr/>Event</span></a><a href="#scrollevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Event</span></a><a href="#scrollstartevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>scroll<wbr/>Start<wbr/>Event</span></a></div></details>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Accessors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Accessors</summary>
 <div><a href="#currentitems"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>current<wbr/>Items</span></a><a href="#itemviewloader"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>item<wbr/>View<wbr/>Loader</span></a><a href="#padding"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>padding</span></a><a href="#paddingbottom"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>padding<wbr/>Bottom</span></a><a href="#paddingleft"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>padding<wbr/>Left</span></a><a href="#paddingright"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>padding<wbr/>Right</span></a><a href="#paddingtop"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>padding<wbr/>Top</span></a></div></details>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Methods</summary>
