@@ -113,6 +113,10 @@ export interface CollectionViewProperties {
     loadMoreThreshold: number;
     scrollOffset: number;
     reorderEnabled: boolean;
+    /** The index the list scrolls to, without animation, once its items are laid out. It happens each time `items` is replaced,
+     * as soon as there are enough items to reach the index. Scrolling to the first index shows the top padding.
+     */
+    initialScrollIndex: number;
     /** Used on iOS to auto update cells size if the cell request a layout change (like image itemLoading).
      * Experimental and true by default
      */
@@ -169,6 +173,18 @@ export abstract class CollectionViewBase extends View implements CollectionViewD
     public _innerHeight: number = 0;
     public _effectiveRowHeight: number;
     public _effectiveColWidth: number;
+
+    private mInitialScrollPending = false;
+
+    /** Called by the platform once the list is laid out. */
+    public applyInitialScroll() {
+        const index = this.initialScrollIndex;
+        if (!this.mInitialScrollPending || !(index >= 0) || !(this.items?.length > index)) {
+            return;
+        }
+        this.mInitialScrollPending = false;
+        this.scrollToIndex(index, false);
+    }
 
     public layoutStyle: string = 'grid';
     public plugins: string[] = [];
@@ -521,6 +537,7 @@ export abstract class CollectionViewBase extends View implements CollectionViewD
         if (newValue instanceof Observable) {
             addWeakEventListener(newValue, ObservableArray.changeEvent, this.onSourceCollectionChangedInternal, this);
         }
+        this.mInitialScrollPending = true;
         // refresh can defer itself: it then freezes `oldValue` until it actually runs
         this._replacedItems = oldValue;
         this.refresh();
@@ -814,6 +831,13 @@ export const autoReloadItemOnLayoutProperty = new Property<CollectionViewBase, b
     valueConverter: booleanConverter
 });
 autoReloadItemOnLayoutProperty.register(CollectionViewBase);
+
+export const initialScrollIndexProperty = new Property<CollectionViewBase, number>({
+    name: 'initialScrollIndex',
+    defaultValue: -1,
+    valueConverter: (value) => parseInt(value, 10)
+});
+initialScrollIndexProperty.register(CollectionViewBase);
 
 export const allowCssPropagationProperty = new Property<CollectionViewBase, boolean>({
     name: 'allowCssPropagation',

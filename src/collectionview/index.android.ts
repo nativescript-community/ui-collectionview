@@ -308,6 +308,9 @@ export class CollectionView extends CollectionViewBase {
                 }
                 // fired after super.onLayout: the RecyclerView is done computing its layout
                 collectionView?.runPendingRefresh();
+                if (nativeView.getChildCount() > 0) {
+                    collectionView?.applyInitialScroll();
+                }
             },
             onMeasure: (widthMeasureSpec, heightMeasureSpec) => owner.deref()?.onMeasure(widthMeasureSpec, heightMeasureSpec)
         });
@@ -1235,10 +1238,17 @@ export class CollectionView extends CollectionViewBase {
             bottom: nativeView.getPaddingBottom(),
             left: nativeView.getPaddingLeft()
         };
+        // a list at its start stays there: the padding at the start is part of the content, the first item keeps its place under it
+        const startKey = this.isHorizontal() ? 'left' : 'top';
+        const atStart = nativeView.getChildCount() > 0 && (this.isHorizontal() ? nativeView.computeHorizontalScrollOffset() : nativeView.computeVerticalScrollOffset()) === 0;
+        const startChanged = newPadding[startKey] !== undefined && newPadding[startKey] !== padding[startKey];
         // tslint:disable-next-line:prefer-object-spread
         const newValue = Object.assign(padding, newPadding);
         nativeView.setClipToPadding(false);
         nativeView.setPadding(newValue.left, newValue.top, newValue.right, newValue.bottom);
+        if (atStart && startChanged) {
+            this.scrollToIndex(0, false);
+        }
         this.updateInnerSize();
     }
 
