@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.5.0](https://github.com/@nativescript-community/ui-collectionview/compare/v6.4.1...v6.5.0) (2026-12-19)
+
+### Features
+
+* initialScrollIndex, a list at its start keeps it, reliable cell resize on iOS ([8e8c4fc](https://github.com/@nativescript-community/ui-collectionview/commit/8e8c4fc9552bee5eda38613859fccf6f093df45c))
+
+### Bug Fixes
+
+* **android:** exact instant scroll to the start of an item ([cd4ee63](https://github.com/@nativescript-community/ui-collectionview/commit/cd4ee6365464e479ea89be1e64470549d460dbb5))
+
 ## [6.4.1](https://github.com/@nativescript-community/ui-collectionview/compare/v6.4.0...v6.4.1) (2026-12-17)
 
 ### Features
