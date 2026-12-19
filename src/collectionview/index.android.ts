@@ -309,7 +309,8 @@ export class CollectionView extends CollectionViewBase {
                 // fired after super.onLayout: the RecyclerView is done computing its layout
                 collectionView?.runPendingRefresh();
                 if (nativeView.getChildCount() > 0) {
-                    collectionView?.applyInitialScroll();
+                    // after this layout pass: a scroll asked inside it is lost when the data is laid out again
+                    nativeView.post(new java.lang.Runnable({ run: () => owner.deref()?.applyInitialScroll() }));
                 }
             },
             onMeasure: (widthMeasureSpec, heightMeasureSpec) => owner.deref()?.onMeasure(widthMeasureSpec, heightMeasureSpec)
