@@ -976,8 +976,15 @@ export class CollectionView extends CollectionViewBase {
         if (!nativeView) {
             return;
         }
-        const nbItems = nativeView.numberOfItemsInSection(0);
+        const nbItems = nativeView.numberOfSections > 0 ? nativeView.numberOfItemsInSection(0) : 0;
         if (nbItems > 0 && index < nbItems) {
+            if (index === 0 && snap === SnapPosition.START) {
+                // the padding at the start is part of the content: the first item goes to its place under it, not to the edge
+                const inset = nativeView.adjustedContentInset;
+                const { x, y } = nativeView.contentOffset;
+                nativeView.setContentOffsetAnimated(this.orientation === 'vertical' ? CGPointMake(x, -inset.top) : CGPointMake(-inset.left, y), animated);
+                return;
+            }
             let scrollPosition = UICollectionViewScrollPosition.Top;
             if (this.orientation === 'vertical') {
                 scrollPosition =
@@ -1104,33 +1111,20 @@ export class CollectionView extends CollectionViewBase {
                     // for a cell to update correctly on cell layout change we need
                     // to do it ourself instead of "propagating it"
                     view['performLayout'] = () => {
-                        // for now we dont check _refreshingVisible as in some cases it prevents correct rendering
-                        // like image needing layout after load
-                        if (this.isLoaded && !this._preparingCell /*  && !this._refreshingVisible */ && !view['inPerformLayout']) {
-                            view['inPerformLayout'] = true;
-                            const index = cell.currentIndex;
-                            const nativeView = this.nativeViewProtected;
-                            const sizes: NSMutableArray<NSValue> = this._delegate instanceof UICollectionViewDelegateImpl ? this._delegate.cachedSizes : null;
-                            if (sizes && index < sizes.count) {
-                                sizes.replaceObjectAtIndexWithObject(index, NSValue.valueWithCGSize(CGSizeZero));
-                            }
-
-                            nativeView.performBatchUpdatesCompletion(() => {
-                                // a reload clears the binding context of the realized cells and prepares them again: there is nothing to update before that.
-                                // Notifying a null item makes templates throw, which aborts the flush of the framework and leaves their cells stale
-                                if (!view.bindingContext) {
-                                    return;
-                                }
-                                // the cell can have been reused for another row since this view was first prepared
-                                const currentIndex = cell.currentIndex;
-                                this.notifyForItemAtIndex(CollectionViewBase.itemLoadingEvent, view, currentIndex, view.bindingContext, cell);
-                                // the order is important because measureCell will set layout as requested and notifyForItemAtIndex would call requestLayout => endless loop
-                                this.measureCell(cell, view, currentIndex);
-                                cell.contentView.subviews.objectAtIndex(0)?.layoutSubviews();
-                                // nativeView.collectionViewLayout.invalidateLayout();
-                            }, null);
-                            view['inPerformLayout'] = false;
+                        if (view['inPerformLayout'] || view['relayoutPending']) {
+                            return;
                         }
+                        // In a task of its own: a content the framework draws right after the cell was bound is drawn while UIKit is
+                        // still laying the list out, which ignores a batch update started there: the cell kept its first size
+                        view['relayoutPending'] = true;
+                        setTimeout(() => {
+                            view['relayoutPending'] = false;
+                            // for now we dont check _refreshingVisible as in some cases it prevents correct rendering
+                            // like image needing layout after load
+                            if (this.isLoaded && !this._preparingCell /*  && !this._refreshingVisible */ && cell.view === view) {
+                                this.reloadCellSize(cell, view);
+                            }
+                        });
                     };
                 } else if (notForCellSizeComp) {
                     // layout requests from the cell content (css or property changes) end on the collection view, which ignores them:
@@ -1160,6 +1154,29 @@ export class CollectionView extends CollectionViewBase {
             this._preparingCell = false;
         }
         return cellSize;
+    }
+    private reloadCellSize(cell: CollectionViewCell, view: View) {
+        view['inPerformLayout'] = true;
+        const index = cell.currentIndex;
+        const sizes: NSMutableArray<NSValue> = this._delegate instanceof UICollectionViewDelegateImpl ? this._delegate.cachedSizes : null;
+        if (sizes && index < sizes.count) {
+            sizes.replaceObjectAtIndexWithObject(index, NSValue.valueWithCGSize(CGSizeZero));
+        }
+
+        this.nativeViewProtected.performBatchUpdatesCompletion(() => {
+            // a reload clears the binding context of the realized cells and prepares them again: there is nothing to update before that.
+            // Notifying a null item makes templates throw, which aborts the flush of the framework and leaves their cells stale
+            if (!view.bindingContext) {
+                return;
+            }
+            // the cell can have been reused for another row since this view was first prepared
+            const currentIndex = cell.currentIndex;
+            this.notifyForItemAtIndex(CollectionViewBase.itemLoadingEvent, view, currentIndex, view.bindingContext, cell);
+            // the order is important because measureCell will set layout as requested and notifyForItemAtIndex would call requestLayout => endless loop
+            this.measureCell(cell, view, currentIndex);
+            cell.contentView.subviews.objectAtIndex(0)?.layoutSubviews();
+        }, null);
+        view['inPerformLayout'] = false;
     }
     public getCellSize(index: number) {
         // let result = this._sizes[index];
@@ -1513,6 +1530,12 @@ class CollectionViewCell extends UICollectionViewCell {
 @NativeClass
 class UICollectionViewImpl extends UICollectionView {
     _owner: WeakRef<CollectionView>;
+    layoutSubviews() {
+        super.layoutSubviews();
+        if (this.bounds.size.height > 0 && this.bounds.size.width > 0 && this.numberOfSections > 0 && this.numberOfItemsInSection(0) > 0) {
+            this._owner?.get()?.applyInitialScroll();
+        }
+    }
     sizeThatFits(size: CGSize): CGSize {
         const owner = this._owner?.get();
         if (owner?.autoSize) {
