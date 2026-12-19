@@ -364,6 +364,16 @@ One easy solution is t modify <code>~/.gitconfig</code> and add</p>
 <td><code>vertical</code> or <code>horizontal</code></td>
 <td>Sets the orientation of the CollectionView. Defaults to <code>vertical</code>.</td>
 </tr>
+<tr>
+<td>initialScrollIndex</td>
+<td><code>number</code></td>
+<td>The index the list scrolls to, without animation, once its items are laid out (each time <code>items</code> is replaced, as soon as there are enough items).</td>
+</tr>
+<tr>
+<td>padding (top)</td>
+<td><code>PercentLength</code></td>
+<td>The padding at the start of the list is part of the content: it scrolls with it, and <code>scrollToIndex(0)</code> and a change of padding at the top keep it visible. A header can lie over it.</td>
+</tr>
 </tbody>
 </table>
 <h3 id="methods" class="tsd-anchor-link">Methods<a href="#methods" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
