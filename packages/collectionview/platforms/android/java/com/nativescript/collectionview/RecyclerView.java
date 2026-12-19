@@ -86,6 +86,11 @@ public class RecyclerView extends androidx.recyclerview.widget.RecyclerView {
         if (layoutManager == null) {
             return;
         }
+        if (instant && snapPosition == LinearSmoothScroller.SNAP_TO_START && layoutManager instanceof androidx.recyclerview.widget.LinearLayoutManager) {
+            // exact where a scroller estimates the sizes of the items it passes over
+            ((androidx.recyclerview.widget.LinearLayoutManager) layoutManager).scrollToPositionWithOffset(position, 0);
+            return;
+        }
         smoothScroller.snapPreference = snapPosition;
         smoothScroller.instant = instant;
         smoothScroller.setTargetPosition(position);
