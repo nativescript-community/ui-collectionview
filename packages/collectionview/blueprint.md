@@ -29,6 +29,7 @@ Run the following command from the root of your project:
 | itemReorderStarted       | Triggered when a reorder started.    |
 | itemReordered       | Triggered when a reorder finished.    |
 | dataPopulated       | Triggered when a refresh has been called.    |
+| layoutReady         | Triggered once the items are laid out: the list can be scrolled and its visible range read (`findFirstVisibleItemIndex()`). It happens again after each replacement of `items`.    |
 
 
 
@@ -45,7 +46,8 @@ Run the following command from the root of your project:
 | spanSize      | `function` | Triggered when an item is loaded. Returns the number of columns that the element should occupy taking into account `colWidth` when the device is vertical and `rowHeight` when horizontal. Parameters: (item, index: number).    |
 | scrollOffset  | `number` | Gets the current scroll. |
 | orientation  | `vertical` or `horizontal` | Sets the orientation of the CollectionView. Defaults to `vertical`. |
-| initialScrollIndex  | `number` | The index the list scrolls to, without animation, once its items are laid out (each time `items` is replaced, as soon as there are enough items). |
+| initialScrollIndex  | `number` | The index the list scrolls to, without animation, once its items are laid out (each time `items` is replaced, as soon as there are enough items, and each time `initialScrollIndex` changes). |
+| initialScrollSnap  | `start`, `center` or `end` | Where the item of `initialScrollIndex` goes. Defaults to `start`. The `SnapPosition` values are accepted too. |
 | padding (top)  | `PercentLength` | The padding at the start of the list is part of the content: it scrolls with it, and `scrollToIndex(0)` and a change of padding at the top keep it visible. A header can lie over it. |
 
 ### Methods
@@ -54,7 +56,7 @@ Run the following command from the root of your project:
 | ------------------------------------------------------ | ------ | ---------------------------------------------------------------------------------------------------------------------- |
 | refresh()                                              | `void` | Forces the CollectionView to reload all its items.                                                                     |
 | refreshVisibleItem()                                   | `void` | Forces CollectionView to reload visible items. |
-| scrollToIndex(index: number, animated: boolean = true) | `void` | Scrolls the CollectionView to the item with the given index. This can be either animated or not. Defaults to animated. |
+| scrollToIndex(index: number, animated: boolean = true, snap: SnapPosition = SnapPosition.START) | `void` | Scrolls the CollectionView to the item with the given index. This can be either animated or not. Defaults to animated. Before the items are laid out, the scroll is kept with its snap and applied (without animation) when they are: only the last one is kept. |
 | isItemAtIndexVisible(index: number)                    | `boolean` | Returns a boolean indicating whether the item is visible. |
 
 ## Usage

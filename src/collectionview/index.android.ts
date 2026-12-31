@@ -308,8 +308,9 @@ export class CollectionView extends CollectionViewBase {
                 }
                 // fired after super.onLayout: the RecyclerView is done computing its layout
                 collectionView?.runPendingRefresh();
-                if (nativeView.getChildCount() > 0) {
-                    collectionView?.applyInitialScroll();
+                if (nativeView.getChildCount() > 0 && collectionView?.hasPendingLayoutWork) {
+                    // after this layout pass: a scroll asked inside it is lost when the data is laid out again
+                    nativeView.post(new java.lang.Runnable({ run: () => owner.deref()?.applyInitialScroll() }));
                 }
             },
             onMeasure: (widthMeasureSpec, heightMeasureSpec) => owner.deref()?.onMeasure(widthMeasureSpec, heightMeasureSpec)
@@ -1206,7 +1207,14 @@ export class CollectionView extends CollectionViewBase {
         }
         return view.computeVerticalScrollOffset() / Utils.layout.getDisplayDensity();
     }
+    /** Before the items are laid out the scroll is kept and applied, without animation, when they are. */
     public scrollToIndex(index: number, animated: boolean = true, snap: SnapPosition = SnapPosition.START) {
+        if (this.deferScrollToIndex(index, snap)) {
+            return;
+        }
+        this.scrollToIndexNow(index, animated, snap);
+    }
+    private scrollToIndexNow(index: number, animated: boolean, snap: SnapPosition) {
         const view = this.nativeViewProtected;
         if (!view) {
             return;
@@ -1247,7 +1255,7 @@ export class CollectionView extends CollectionViewBase {
         nativeView.setClipToPadding(false);
         nativeView.setPadding(newValue.left, newValue.top, newValue.right, newValue.bottom);
         if (atStart && startChanged) {
-            this.scrollToIndex(0, false);
+            this.scrollToIndexNow(0, false, SnapPosition.START);
         }
         this.updateInnerSize();
     }

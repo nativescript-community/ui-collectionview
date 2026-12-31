@@ -94,6 +94,17 @@ function toDevicePixels(length: CoreTypesLength, auto: number = Number.NaN, pare
     }
 }
 
+/** The snap values, the same as `SnapPosition` of each platform. */
+const SNAP_START = -1;
+const SNAP_END = 1;
+const SNAP_CENTER = 2;
+export type InitialScrollSnap = 'start' | 'center' | 'end' | number;
+
+interface PendingScroll {
+    index: number;
+    snap: number;
+}
+
 /**
  * The attributes of a `<collectionview>`: the JSX typings of the svelte bindings are built from this interface, so a
  * property is an element attribute when it is declared here. Merged into `CollectionViewBase` below.
@@ -114,9 +125,12 @@ export interface CollectionViewProperties {
     scrollOffset: number;
     reorderEnabled: boolean;
     /** The index the list scrolls to, without animation, once its items are laid out. It happens each time `items` is replaced,
-     * as soon as there are enough items to reach the index. Scrolling to the first index shows the top padding.
+     * as soon as there are enough items to reach the index, and each time `initialScrollIndex` itself changes.
+     * Scrolling to the first index shows the top padding.
      */
     initialScrollIndex: number;
+    /** Where the item of `initialScrollIndex` goes: 'start' (default), 'center' or 'end'. The `SnapPosition` values are accepted too. */
+    initialScrollSnap: InitialScrollSnap;
     /** Used on iOS to auto update cells size if the cell request a layout change (like image itemLoading).
      * Experimental and true by default
      */
@@ -162,6 +176,8 @@ export abstract class CollectionViewBase extends View implements CollectionViewD
     public static itemReorderStartedEvent = 'itemReorderStarted';
     public static loadMoreItemsEvent = 'loadMoreItems';
     public static dataPopulatedEvent = 'dataPopulated';
+    /** Triggered once the items are laid out: the list can be scrolled and its visible range read. It happens again after each replacement of `items`. */
+    public static layoutReadyEvent = 'layoutReady';
     public static knownFunctions = ['itemTemplateSelector', 'itemIdGenerator', 'spanSize']; // See component-builder.ts isKnownFunction
 
     public allowCssPropagation: boolean;
@@ -175,15 +191,73 @@ export abstract class CollectionViewBase extends View implements CollectionViewD
     public _effectiveColWidth: number;
 
     private mInitialScrollPending = false;
+    private mLayoutReady = false;
+    private mPendingScroll: PendingScroll = null;
 
-    /** Called by the platform once the list is laid out. */
+    /** True once the items are laid out: the list can be scrolled. It is false again each time `items` is replaced, until the new items are laid out. */
+    public get isLayoutReady() {
+        return this.mLayoutReady;
+    }
+
+    /** True while the platform has something to do the next time the list is laid out. */
+    public get hasPendingLayoutWork() {
+        return !this.mLayoutReady || this.mInitialScrollPending || !!this.mPendingScroll;
+    }
+
+    /** Called by the platform each time the list is laid out with items. */
     public applyInitialScroll() {
-        const index = this.initialScrollIndex;
-        if (!this.mInitialScrollPending || !(index >= 0) || !(this.items?.length > index)) {
+        if (!this.nativeViewProtected) {
+            // a callback posted by the platform can run after the native view is gone: it must not mark the list ready
             return;
         }
-        this.mInitialScrollPending = false;
-        this.scrollToIndex(index, false);
+        if (this._isDataDirty) {
+            // the list still shows the previous items
+            return;
+        }
+        const firstLayout = !this.mLayoutReady;
+        this.mLayoutReady = true;
+        const count = this.items?.length ?? 0;
+        // a scroll asked before the layout is applied last: it was asked explicitly, `initialScrollIndex` is a default
+        const pending = this.mPendingScroll;
+        this.mPendingScroll = null;
+        const index = this.initialScrollIndex;
+        if (this.mInitialScrollPending && index >= 0 && count > index) {
+            this.mInitialScrollPending = false;
+            this.scrollToIndex(index, false, this.initialScrollSnap as number);
+        }
+        // an index the items do not reach is dropped: it would scroll a later, unrelated, data
+        if (pending && pending.index >= 0 && pending.index < count) {
+            this.scrollToIndex(pending.index, false, pending.snap);
+        }
+        if (firstLayout) {
+            this.notify({ eventName: CollectionViewBase.layoutReadyEvent });
+        }
+    }
+
+    /** Arms `initialScrollIndex` again: used when it changes, or when `items` is replaced. */
+    public armInitialScroll() {
+        this.mInitialScrollPending = this.initialScrollIndex >= 0;
+        if (this.mInitialScrollPending && this.mLayoutReady) {
+            this.applyInitialScroll();
+        }
+    }
+
+    /** To be called first by the platform `scrollToIndex`. Before the items are laid out a scroll is lost: it is kept, with its snap,
+     * and applied (without animation) when they are. Only the last one is kept, any scroll asked once laid out drops it.
+     * @returns true when the scroll was kept for later: the platform has nothing to do.
+     */
+    protected deferScrollToIndex(index: number, snap: number) {
+        if (this.mLayoutReady) {
+            this.mPendingScroll = null;
+            return false;
+        }
+        this.mPendingScroll = { index, snap };
+        return true;
+    }
+
+    disposeNativeView() {
+        this.mLayoutReady = false;
+        super.disposeNativeView();
     }
 
     public layoutStyle: string = 'grid';
@@ -249,7 +323,7 @@ export abstract class CollectionViewBase extends View implements CollectionViewD
     public abstract isItemAtIndexVisible(index: number);
     public abstract findFirstVisibleItemIndex(): number;
     public abstract findLastVisibleItemIndex(): number;
-    public abstract scrollToIndex(index: number, animated: boolean);
+    public abstract scrollToIndex(index: number, animated?: boolean, snap?: number);
     public abstract scrollToOffset(value: number, animated?: boolean): any;
 
     protected updateInnerSize() {
@@ -537,7 +611,8 @@ export abstract class CollectionViewBase extends View implements CollectionViewD
         if (newValue instanceof Observable) {
             addWeakEventListener(newValue, ObservableArray.changeEvent, this.onSourceCollectionChangedInternal, this);
         }
-        this.mInitialScrollPending = true;
+        this.mLayoutReady = false;
+        this.armInitialScroll();
         // refresh can defer itself: it then freezes `oldValue` until it actually runs
         this._replacedItems = oldValue;
         this.refresh();
@@ -566,6 +641,10 @@ export abstract class CollectionViewBase extends View implements CollectionViewD
     onSourceCollectionChangedInternal(event: ChangedData<any>) {
         if (this._dataUpdatesSuspended === false) {
             this.onSourceCollectionChanged(event);
+            if (this.mLayoutReady && !(this.items?.length > 0)) {
+                // emptied in place: nothing is laid out any more, `layoutReady` is for the next items
+                this.mLayoutReady = false;
+            }
         }
     }
     // onItemsChanged(oldValue, newValue) {
@@ -835,9 +914,33 @@ autoReloadItemOnLayoutProperty.register(CollectionViewBase);
 export const initialScrollIndexProperty = new Property<CollectionViewBase, number>({
     name: 'initialScrollIndex',
     defaultValue: -1,
-    valueConverter: (value) => parseInt(value, 10)
+    valueConverter: (value) => parseInt(value, 10),
+    valueChanged: (target: CollectionViewBase, oldValue: number, newValue: number) => {
+        target.armInitialScroll();
+    }
 });
 initialScrollIndexProperty.register(CollectionViewBase);
+
+export const initialScrollSnapProperty = new Property<CollectionViewBase, InitialScrollSnap>({
+    name: 'initialScrollSnap',
+    defaultValue: SNAP_START,
+    valueConverter: (value: any) => {
+        if (typeof value === 'string') {
+            value = /^\s*-?\d+\s*$/.test(value) ? parseInt(value, 10) : value.trim().toLowerCase();
+        }
+        switch (value) {
+            case 'center':
+            case SNAP_CENTER:
+                return SNAP_CENTER;
+            case 'end':
+            case SNAP_END:
+                return SNAP_END;
+            default:
+                return SNAP_START;
+        }
+    }
+});
+initialScrollSnapProperty.register(CollectionViewBase);
 
 export const allowCssPropagationProperty = new Property<CollectionViewBase, boolean>({
     name: 'allowCssPropagation',

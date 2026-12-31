@@ -971,7 +971,11 @@ export class CollectionView extends CollectionViewBase {
     get verticalOffsetY() {
         return this.nativeViewProtected?.contentOffset.y || 0;
     }
+    /** Before the items are laid out the scroll is kept and applied, without animation, when they are. */
     public scrollToIndex(index: number, animated: boolean = true, snap: SnapPosition = SnapPosition.START) {
+        if (this.deferScrollToIndex(index, snap)) {
+            return;
+        }
         const nativeView = this.nativeViewProtected;
         if (!nativeView) {
             return;
