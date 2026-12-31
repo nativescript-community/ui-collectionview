@@ -42,6 +42,7 @@ declare global {
             paddingTop?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
             'on:dataPopulated'?: (args: EventData) => void;
             'on:layoutCompleted'?: (args: EventData) => void;
+            'on:layoutReady'?: (args: EventData) => void;
             'on:loadMoreItems'?: (args: EventData) => void;
             'on:scroll'?: (args: CollectionViewScrollEventData) => void;
             'on:scrollStart'?: (args: CollectionViewScrollEventData) => void;
