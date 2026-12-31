@@ -5,7 +5,7 @@ export * from './index-common';
 
 export type Orientation = 'horizontal' | 'vertical';
 export enum SnapPosition {
-    START = 0,
+    START = -1,
     END = 1,
     CENTER = 2
 }

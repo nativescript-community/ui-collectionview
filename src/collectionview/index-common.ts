@@ -206,6 +206,10 @@ export abstract class CollectionViewBase extends View implements CollectionViewD
 
     /** Called by the platform each time the list is laid out with items. */
     public applyInitialScroll() {
+        if (!this.nativeViewProtected) {
+            // a callback posted by the platform can run after the native view is gone: it must not mark the list ready
+            return;
+        }
         if (this._isDataDirty) {
             // the list still shows the previous items
             return;
@@ -637,6 +641,10 @@ export abstract class CollectionViewBase extends View implements CollectionViewD
     onSourceCollectionChangedInternal(event: ChangedData<any>) {
         if (this._dataUpdatesSuspended === false) {
             this.onSourceCollectionChanged(event);
+            if (this.mLayoutReady && !(this.items?.length > 0)) {
+                // emptied in place: nothing is laid out any more, `layoutReady` is for the next items
+                this.mLayoutReady = false;
+            }
         }
     }
     // onItemsChanged(oldValue, newValue) {
@@ -917,7 +925,10 @@ export const initialScrollSnapProperty = new Property<CollectionViewBase, Initia
     name: 'initialScrollSnap',
     defaultValue: SNAP_START,
     valueConverter: (value: any) => {
-        switch (typeof value === 'string' ? value.toLowerCase() : value) {
+        if (typeof value === 'string') {
+            value = /^\s*-?\d+\s*$/.test(value) ? parseInt(value, 10) : value.trim().toLowerCase();
+        }
+        switch (value) {
             case 'center':
             case SNAP_CENTER:
                 return SNAP_CENTER;
