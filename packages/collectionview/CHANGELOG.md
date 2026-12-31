@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.6.0](https://github.com/nativescript-community/ui-collectionview/compare/v6.5.0...v6.6.0) (2026-12-31)
+
+### Features
+
+* scrollToIndex before the first layout is kept, initialScrollSnap, layoutReady event ([7cffa01](https://github.com/nativescript-community/ui-collectionview/commit/7cffa01ded1460d0394b49554726bec09d844445))
+
 ## [6.5.0](https://github.com/nativescript-community/ui-collectionview/compare/v6.4.1...v6.5.0) (2026-12-19)
 
 ### Features

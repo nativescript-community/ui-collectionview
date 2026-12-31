@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.6.0](https://github.com/@nativescript-community/ui-collectionview/compare/v6.5.0...v6.6.0) (2026-12-31)
+
+### Features
+
+* scrollToIndex before the first layout is kept, initialScrollSnap, layoutReady event ([7cffa01](https://github.com/@nativescript-community/ui-collectionview/commit/7cffa01ded1460d0394b49554726bec09d844445))
+
+### Bug Fixes
+
+* **android:** apply the initial scroll after the layout pass ([827683c](https://github.com/@nativescript-community/ui-collectionview/commit/827683c40ce4b2812b2813ad9e80bc2f708fd635))
+* layoutReady follows a list emptied in place, ignore a callback after dispose, numeric snap strings, SnapPosition.START typing ([218f85c](https://github.com/@nativescript-community/ui-collectionview/commit/218f85c21f68b8962c02959695fbcb2509872069))
+
 ## [6.5.0](https://github.com/@nativescript-community/ui-collectionview/compare/v6.4.1...v6.5.0) (2026-12-19)
 
 ### Features
