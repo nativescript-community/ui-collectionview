@@ -307,6 +307,10 @@ One easy solution is t modify <code>~/.gitconfig</code> and add</p>
 <td>dataPopulated</td>
 <td>Triggered when a refresh has been called.</td>
 </tr>
+<tr>
+<td>layoutReady</td>
+<td>Triggered once the items are laid out: the list can be scrolled and its visible range read (<code>findFirstVisibleItemIndex()</code>). It happens again after each replacement of <code>items</code>.</td>
+</tr>
 </tbody>
 </table>
 <h3 id="properties" class="tsd-anchor-link">Properties<a href="#properties" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
@@ -367,7 +371,12 @@ One easy solution is t modify <code>~/.gitconfig</code> and add</p>
 <tr>
 <td>initialScrollIndex</td>
 <td><code>number</code></td>
-<td>The index the list scrolls to, without animation, once its items are laid out (each time <code>items</code> is replaced, as soon as there are enough items).</td>
+<td>The index the list scrolls to, without animation, once its items are laid out (each time <code>items</code> is replaced, as soon as there are enough items, and each time <code>initialScrollIndex</code> changes).</td>
+</tr>
+<tr>
+<td>initialScrollSnap</td>
+<td><code>start</code>, <code>center</code> or <code>end</code></td>
+<td>Where the item of <code>initialScrollIndex</code> goes. Defaults to <code>start</code>. The <code>SnapPosition</code> values are accepted too.</td>
 </tr>
 <tr>
 <td>padding (top)</td>
@@ -397,9 +406,9 @@ One easy solution is t modify <code>~/.gitconfig</code> and add</p>
 <td>Forces CollectionView to reload visible items.</td>
 </tr>
 <tr>
-<td>scrollToIndex(index: number, animated: boolean = true)</td>
+<td>scrollToIndex(index: number, animated: boolean = true, snap: SnapPosition = SnapPosition.START)</td>
 <td><code>void</code></td>
-<td>Scrolls the CollectionView to the item with the given index. This can be either animated or not. Defaults to animated.</td>
+<td>Scrolls the CollectionView to the item with the given index. This can be either animated or not. Defaults to animated. Before the items are laid out, the scroll is kept with its snap and applied (without animation) when they are: only the last one is kept.</td>
 </tr>
 <tr>
 <td>isItemAtIndexVisible(index: number)</td>
