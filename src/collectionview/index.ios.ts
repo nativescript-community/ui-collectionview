@@ -621,6 +621,11 @@ export class CollectionView extends CollectionViewBase {
             p.onLayout && p.onLayout(this, left, top, right, bottom);
         });
 
+        this.setupLayout();
+    }
+
+    /** Gives the list its delegate and the items: needs the size of the list, known once it is measured. */
+    private setupLayout() {
         if (!this._delegate) {
             const layoutStyle = CollectionViewBase.layoutStyles[this.layoutStyle];
             if (layoutStyle && layoutStyle.createDelegate) {
@@ -645,6 +650,14 @@ export class CollectionView extends CollectionViewBase {
         const layoutKey = this._innerWidth + '_' + this._innerHeight;
         if (this._lastLayoutKey !== layoutKey) {
             this.refresh();
+        }
+    }
+
+    public onMeasure(widthMeasureSpec: number, heightMeasureSpec: number) {
+        super.onMeasure(widthMeasureSpec, heightMeasureSpec);
+        // measured after it was loaded but not laid out by NativeScript (a tab of a Mac Catalyst window): `onLayout` never comes, and without it the list has neither its delegate nor its items
+        if (this.isLoaded && !this._lastLayoutKey && this._innerWidth > 0 && this._innerHeight > 0 && this.nativeViewProtected?.collectionViewLayout) {
+            this.setupLayout();
         }
     }
 
