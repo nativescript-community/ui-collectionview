@@ -111,6 +111,11 @@ interface PendingScroll {
  */
 export interface CollectionViewProperties {
     isBounceEnabled: boolean;
+    /**
+     * Whether an item clips what it draws outside of its bounds (default true). Set it to false when an item draws outside of itself, like the shadow of a button:
+     * iOS: the cell is not clipped (the views inside must not clip either: `clipToBounds` of a layout). Android: the list does not clip its children.
+     */
+    clipChildren: boolean;
     isScrollEnabled: boolean;
     reverseLayout: boolean;
     orientation: Orientation;
@@ -858,6 +863,12 @@ export const isBounceEnabledProperty = new Property<CollectionViewBase, boolean>
     valueConverter: booleanConverter
 });
 isBounceEnabledProperty.register(CollectionViewBase);
+export const clipChildrenProperty = new Property<CollectionViewBase, boolean>({
+    name: 'clipChildren',
+    defaultValue: true,
+    valueConverter: booleanConverter
+});
+clipChildrenProperty.register(CollectionViewBase);
 export const reverseLayoutProperty = new Property<CollectionViewBase, boolean>({
     name: 'reverseLayout',
     defaultValue: false,

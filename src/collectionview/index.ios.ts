@@ -36,6 +36,7 @@ import {
     CLogTypes,
     CollectionViewBase,
     ListViewViewTypes,
+    clipChildrenProperty,
     isBounceEnabledProperty,
     isScrollEnabledProperty,
     itemTemplatesProperty,
@@ -543,6 +544,13 @@ export class CollectionView extends CollectionViewBase {
         this.nativeViewProtected.scrollEnabled = value;
         this.scrollEnabledBeforeDragging = value;
     }
+    [clipChildrenProperty.setNative](value: boolean) {
+        const cells = this.nativeViewProtected.visibleCells;
+        for (let index = 0; index < cells.count; index++) {
+            cells.objectAtIndex(index).clipsToBounds = value;
+        }
+    }
+
     [isBounceEnabledProperty.setNative](value: boolean) {
         this.nativeViewProtected.bounces = value;
         // this.nativeViewProtected.alwaysBounceHorizontal = value;
@@ -1331,7 +1339,7 @@ export class CollectionView extends CollectionViewBase {
             // we set zPosition to allow overlap. Should we make it an option?
             cell.layer.zPosition = indexPath.row;
         }
-        cell.clipsToBounds = true;
+        cell.clipsToBounds = this.clipChildren;
         const firstRender = !cell.view;
         if (Trace.isEnabled()) {
             CLog(CLogTypes.log, 'collectionViewCellForItemAtIndexPath', indexPath.row, templateType, !!cell.view, cell);
