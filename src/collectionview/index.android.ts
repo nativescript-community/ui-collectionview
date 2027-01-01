@@ -23,6 +23,7 @@ import {
     CollectionViewItemDisplayEventData,
     CollectionViewItemEventData,
     Orientation,
+    clipChildrenProperty,
     itemOverlapProperty,
     reorderLongPressEnabledProperty,
     reorderingEnabledProperty,
@@ -692,6 +693,10 @@ export class CollectionView extends CollectionViewBase {
             (layoutManager as any).setScrollEnabled(value);
         }
     }
+    [clipChildrenProperty.setNative](value: boolean) {
+        this.nativeViewProtected.setClipChildren(value);
+    }
+
     [reverseLayoutProperty.setNative](value: boolean) {
         const layoutManager = this.layoutManager;
         if (layoutManager && (layoutManager as any).setReverseLayout) {
