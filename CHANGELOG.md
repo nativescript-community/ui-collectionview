@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.6.1](https://github.com/@nativescript-community/ui-collectionview/compare/v6.6.0...v6.6.1) (2027-01-01)
+
+### Features
+
+* **collectionview:** clipChildren property ([24b09b5](https://github.com/@nativescript-community/ui-collectionview/commit/24b09b5b39f8c0263da9b5ac6878f1e2369be272))
+
 ## [6.6.0](https://github.com/@nativescript-community/ui-collectionview/compare/v6.5.0...v6.6.0) (2026-12-31)
 
 ### Features
