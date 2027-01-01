@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.6.2](https://github.com/@nativescript-community/ui-collectionview/compare/v6.6.1...v6.6.2) (2027-01-01)
+
+### Bug Fixes
+
+* **ios:** a list measured after it was loaded, and never laid out, sets itself up ([b8a5e4b](https://github.com/@nativescript-community/ui-collectionview/commit/b8a5e4bff47b0483ca0fe4276a98eafbeb88170e))
+
 ## [6.6.1](https://github.com/@nativescript-community/ui-collectionview/compare/v6.6.0...v6.6.1) (2027-01-01)
 
 ### Features
