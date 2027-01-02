@@ -120,6 +120,7 @@ export class CollectionView extends CollectionViewBase {
     _delegate: UICollectionViewDelegateImpl | UICollectionViewDelegateFixedSizeImpl;
     private _preparingCell: boolean = false;
     private _refreshingVisible: boolean = false;
+    private layoutWorkQueued = false;
     // private _sizes: number[][];
     private _map: Map<CollectionViewCell, ItemView>;
     _measureCellMap: Map<string, { cell: CollectionViewCell; view: View }>;
@@ -166,7 +167,7 @@ export class CollectionView extends CollectionViewBase {
         }
         // const view = UICollectionViewImpl.initWithFrameCollectionViewLayout(CGRectMake(0, 0, 0, 0), layout) as UICollectionViewImpl;
 
-        const view = UICollectionViewImpl.initWithOwner(this, layout);
+        const view = (isMacCatalyst ? UICollectionViewCatalystImpl : UICollectionViewImpl).initWithOwner(this, layout);
         view.backgroundColor = UIColor.clearColor;
         this._itemTemplatesInternal.forEach((t) => {
             view.registerClassForCellWithReuseIdentifier(CollectionViewCell.class(), t.key.toLowerCase());
@@ -1369,6 +1370,14 @@ export class CollectionView extends CollectionViewBase {
         return cell;
     }
     collectionViewWillDisplayCellForItemAtIndexPath(collectionView: UICollectionView, cell: UICollectionViewCell, indexPath: NSIndexPath) {
+        if (isMacCatalyst && this.hasPendingLayoutWork && !this.layoutWorkQueued) {
+            // `UICollectionViewCatalystImpl` has no `layoutSubviews` to say that the list was laid out with items: the cells are what says it
+            this.layoutWorkQueued = true;
+            setTimeout(() => {
+                this.layoutWorkQueued = false;
+                this.applyInitialScroll();
+            });
+        }
         if (this.reverseLayout) {
             cell.transform = CGAffineTransformMakeRotation(-Math.PI);
         }
@@ -1552,6 +1561,38 @@ class CollectionViewCell extends UICollectionViewCell {
     }
 }
 
+/** The size of the list when it fits its content (`autoSize`), undefined when UIKit answers. */
+function fittingContentSize(view: UICollectionView, owner: CollectionView | undefined): CGSize | undefined {
+    if (!owner?.autoSize) {
+        return undefined;
+    }
+    if (view.superview) {
+        view.superview?.layoutIfNeeded();
+    }
+    const horizontal = owner.orientation === 'horizontal';
+    // Calculate the total size based on the cells' sizes
+    let width = 0;
+    let height = 0;
+    const dataSource = owner._dataSource;
+    const delegate = owner._delegate as UICollectionViewDelegateFlowLayout;
+    if (dataSource && delegate) {
+        const numberOfItems = dataSource.collectionViewNumberOfItemsInSection(view, 0);
+        for (let index = 0; index < numberOfItems; index++) {
+            const indexPath = NSIndexPath.indexPathForItemInSection(index, 0);
+            const estimatedSize = delegate.collectionViewLayoutSizeForItemAtIndexPath(view, owner._layout, indexPath) ?? CGSizeZero;
+            if (horizontal) {
+                width = Math.max(width, estimatedSize.width);
+                height += estimatedSize.height;
+            } else {
+                height = Math.max(height, estimatedSize.height);
+                width += estimatedSize.width;
+            }
+        }
+        return CGSizeMake(width, height);
+    }
+    return undefined;
+}
+
 @NativeClass
 class UICollectionViewImpl extends UICollectionView {
     _owner: WeakRef<CollectionView>;
@@ -1562,37 +1603,31 @@ class UICollectionViewImpl extends UICollectionView {
         }
     }
     sizeThatFits(size: CGSize): CGSize {
-        const owner = this._owner?.get();
-        if (owner?.autoSize) {
-            if (this.superview) {
-                this.superview?.layoutIfNeeded();
-            }
-            const horizontal = owner.orientation === 'horizontal';
-            // Calculate the total size based on the cells' sizes
-            let width = 0;
-            let height = 0;
-            const dataSource = owner._dataSource;
-            const delegate = owner._delegate as UICollectionViewDelegateFlowLayout;
-            if (dataSource && delegate) {
-                const numberOfItems = dataSource.collectionViewNumberOfItemsInSection(this, 0);
-                for (let index = 0; index < numberOfItems; index++) {
-                    const indexPath = NSIndexPath.indexPathForItemInSection(index, 0);
-                    const estimatedSize = delegate.collectionViewLayoutSizeForItemAtIndexPath(this, owner._layout, indexPath) ?? CGSizeZero;
-                    if (horizontal) {
-                        width = Math.max(width, estimatedSize.width);
-                        height += estimatedSize.height;
-                    } else {
-                        height = Math.max(height, estimatedSize.height);
-                        width += estimatedSize.width;
-                    }
-                }
-                return CGSizeMake(width, height);
-            }
-        }
-        return super.sizeThatFits(size);
+        return fittingContentSize(this, this._owner?.get()) ?? super.sizeThatFits(size);
     }
     static initWithOwner(owner: CollectionView, layout) {
         const view = UICollectionViewImpl.alloc().initWithFrameCollectionViewLayout(CGRectMake(0, 0, 0, 0), layout) as UICollectionViewImpl;
+        view._owner = new WeakRef(owner);
+        return view;
+    }
+}
+
+/**
+ * The list on Mac Catalyst. AppKit observes (KVO) the scroll view it takes for the one under the titlebar, from a moment after the window is shown: the class of the
+ * view then is a runtime subclass of ours, and the NativeScript runtime, which finds a `super` call by the name of that class, takes our override for the
+ * implementation of the super class: a `super.layoutSubviews()` calls the override again until the stack is exhausted. UIKit never gets to lay the list out, and the
+ * cells of the rows scrolled to (or reloaded) are not made until the observation ends (the app is put in the background and back). So this class overrides
+ * no method that calls `super`: `layoutSubviews` is left to UIKit (the list tells that it was laid out from `collectionViewWillDisplayCellForItemAtIndexPath`) and
+ * `sizeThatFits` answers what UIKit does, the size of the view. It does not extend `UICollectionViewImpl`: the runtime finds the `super` of an instance by its class.
+ */
+@NativeClass
+class UICollectionViewCatalystImpl extends UICollectionView {
+    _owner: WeakRef<CollectionView>;
+    sizeThatFits(size: CGSize): CGSize {
+        return fittingContentSize(this, this._owner?.get()) ?? this.bounds.size;
+    }
+    static initWithOwner(owner: CollectionView, layout) {
+        const view = UICollectionViewCatalystImpl.alloc().initWithFrameCollectionViewLayout(CGRectMake(0, 0, 0, 0), layout) as UICollectionViewCatalystImpl;
         view._owner = new WeakRef(owner);
         return view;
     }
