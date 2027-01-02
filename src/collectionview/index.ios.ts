@@ -777,7 +777,16 @@ export class CollectionView extends CollectionViewBase {
                 if (this.animateItemUpdate) {
                     reload();
                 } else {
-                    UIView.performWithoutAnimation(reload);
+                    // not `UIView.performWithoutAnimation(reload)`: with the animations disabled when `performBatchUpdates` is called, UIKit does not ask the data source for the cells of
+                    // the reloaded items in the batch, but at a later layout pass that a list of a window that is not the active one (Mac Catalyst) does not get until something else
+                    // invalidates it: the reloaded rows stayed blank. Disabling the layer actions keeps the reload without animation and the cells are made in the batch.
+                    CATransaction.begin();
+                    CATransaction.setDisableActions(true);
+                    try {
+                        reload();
+                    } finally {
+                        CATransaction.commit();
+                    }
                 }
                 return;
             }
