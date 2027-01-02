@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.6.3](https://github.com/nativescript-community/ui-collectionview/compare/v6.6.2...v6.6.3) (2027-01-02)
+
+**Note:** Version bump only for package @nativescript-community/ui-collectionview
+
 ## [6.6.2](https://github.com/nativescript-community/ui-collectionview/compare/v6.6.1...v6.6.2) (2027-01-01)
 
 **Note:** Version bump only for package @nativescript-community/ui-collectionview

@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.6.3](https://github.com/@nativescript-community/ui-collectionview/compare/v6.6.2...v6.6.3) (2027-01-02)
+
+### Bug Fixes
+
+* **ios:** on Mac Catalyst the list view has no layoutSubviews override, AppKit's KVO made it recurse ([aea2491](https://github.com/@nativescript-community/ui-collectionview/commit/aea2491d65c8f1f9d0903a41c4783ac5c2c688fe)), references [NativeScript/ios#671](https://github.com/NativeScript/ios/issues/671)
+
 ## [6.6.2](https://github.com/@nativescript-community/ui-collectionview/compare/v6.6.1...v6.6.2) (2027-01-01)
 
 ### Bug Fixes
